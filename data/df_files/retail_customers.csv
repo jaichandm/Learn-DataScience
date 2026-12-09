@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,gender,city,state,annual_spend_usd
+1,Romain,Southcott,Male,San Diego,California,360.78
+2,Cosimo,Molyneaux,Male,El Paso,Texas,1431.06
+3,Bambi,Westrip,Female,San Antonio,Texas,384.16
+4,Roarke,Pankettman,Male,Memphis,Tennessee,776.55
+5,Mikaela,Althorpe,Female,Baltimore,Maryland,807.31
+6,Diya,Birt,Male,New Orleans,Louisiana,425.95
+7,Mikaela,Jackson,Female,Sacramento,California,208.15
+8,Evelyn,Miller,Male,El Paso,Texas,528.0
+9,Natale,Anderson,Female,El Paso,Texas,1717.37
+10,Mikaela,Miller,Male,San Diego,California,1676.9
+11,Natale,Martina,Male,Atlanta,Georgia,998.91
+12,Issiah,Taylor,Female,New York City,New York,1662.63
+13,Vivaan,de Villier,Male,El Paso,Texas,1866.74
+14,Vihaan,MacWhan,Female,Houston,Texas,81.24
+15,Aarav,Miller,Male,Houston,Texas,45.36
+16,Arjun,Jackson,Male,Denver,Colorado,501.1
+17,Jacob,Johnson,Female,New York City,New York,417.52
+18,Marietta,Garcia,Female,Washington,District of Columbia,807.51
+19,Ananya,Molyneaux,Male,Cincinnati,Ohio,771.02
+20,Mason,Althorpe,Male,Atlanta,Georgia,266.2
+21,Jacob,Westrip,Female,San Diego,California,111.52
+22,Noah,Westrip,Female,Washington,District of Columbia,1741.6
+23,Sari,Alman,Female,Washington,District of Columbia,1690.96
+24,Winonah,Jackson,Female,Dallas,Texas,815.5
+25,Arjun,Moore,Female,Sacramento,California,1129.44
+26,Amelia,Westrip,Male,Houston,Texas,304.88
+27,Elijah,Westrip,Female,Carol Stream,Illinois,1129.91
+28,Ananya,Martina,Male,Atlanta,Georgia,969.13
+29,Emma,Rodriguez,Female,Denver,Colorado,405.22
+30,Mason,Smith,Male,Pittsburgh,Pennsylvania,166.86
+31,Mason,Garcia,Female,Washington,District of Columbia,619.5
+32,Mikol,Heball,Female,Denver,Colorado,768.12
+33,Mikaela,Anderson,Male,Atlanta,Georgia,407.73
+34,Emma,MacWhan,Female,Houston,Texas,1320.91
+35,Kavya,Westrip,Male,Washington,District of Columbia,540.32
+36,Roarke,Anderson,Female,Baltimore,Maryland,1235.82
+37,Diya,Heckle,Male,Indianapolis,Indiana,367.8
+38,Ananya,Southcott,Male,Washington,District of Columbia,1397.93
+39,Bob,Brown,Male,Cincinnati,Ohio,946.91
+40,Mia,Moore,Male,Memphis,Tennessee,9.44
+41,Enrichetta,Wilson,Male,New York City,New York,434.94
+42,Aditya,Jackson,Female,Baltimore,Maryland,280.71
+43,Aarav,Williams,Female,Cincinnati,Ohio,166.76
+44,Liam,Johnson,Female,Indianapolis,Indiana,98.7
+45,Roarke,Wilson,Male,Savannah,Georgia,606.87
+46,Issiah,Cullip,Male,Washington,District of Columbia,1364.25
+47,Mason,de Villier,Male,Sacramento,California,179.79
+48,Kavya,Martinez,Female,Denver,Colorado,157.93
+49,Harper,Gonzalez,Female,El Paso,Texas,374.81
+50,Vihaan,Althorpe,Male,Atlanta,Georgia,724.44
+51,Aditya,Miller,Female,Savannah,Georgia,363.55
+52,Sari,Johnson,Male,Washington,District of Columbia,928.92
+53,Noah,Miller,Male,Sacramento,California,1099.72
+54,Logan,Standbrooke,Male,Kansas City,Missouri,143.47
+55,Ethan,Westrip,Male,New York City,New York,501.37
+56,Bambi,Malpas,Female,Sacramento,California,197.36
+57,Emma,Jones,Female,Savannah,Georgia,95.08
+58,Tine,Thomas,Male,Sacramento,California,2016.18
+59,Aditya,Brown,Female,El Paso,Texas,656.87
+60,Evelyn,MacWhan,Female,Washington,District of Columbia,504.4
+61,Winonah,Thomas,Female,Indianapolis,Indiana,1197.15
+62,Aditya,Gonzalez,Female,Dallas,Texas,407.33
+63,Noah,Cullip,Male,Denver,Colorado,184.61
+64,Issiah,Wilson,Female,Washington,District of Columbia,174.61
+65,Elijah,Thomas,Male,Houston,Texas,267.5
+66,Eva,Johnson,Female,Indianapolis,Indiana,928.03
+67,Merrili,Birt,Male,Denver,Colorado,485.64
+68,Noah,Lopez,Female,Waterbury,Connecticut,839.0
+69,Roarke,Smith,Male,Dallas,Texas,1035.6
+70,Logan,Southcott,Male,Denver,Colorado,759.99
+71,Arjun,Gonzalez,Female,Kansas City,Missouri,127.4
+72,Sari,McSperrin,Female,Sacramento,California,608.22
+73,Logan,Thomas,Male,New York City,New York,1092.68
+74,Marietta,Miller,Female,Kansas City,Missouri,418.38
+75,Evelyn,Jones,Female,Houston,Texas,1275.11
+76,Logan,Cullip,Male,Denver,Colorado,944.53
+77,Eva,Wilson,Female,Savannah,Georgia,420.2
+78,Mikol,Cullip,Male,El Paso,Texas,1038.08
+79,Olivia,Brown,Female,New York City,New York,220.2
+80,Harper,Jackson,Male,Washington,District of Columbia,195.34
+81,Tobit,Birt,Male,Houston,Texas,967.68
+82,Lucas,Malpas,Female,El Paso,Texas,706.22
+83,Enrichetta,Standbrooke,Female,San Diego,California,1141.12
+84,Ananya,Rodriguez,Female,El Paso,Texas,139.8
+85,Mia,McSperrin,Female,San Diego,California,526.13
+86,Aarav,Jackson,Female,Dallas,Texas,25.41
+87,Mikaela,Taylor,Female,Atlanta,Georgia,533.49
+88,David,Malpas,Female,Atlanta,Georgia,627.47
+89,Vihaan,Lopez,Male,San Antonio,Texas,375.12
+90,Ananya,Cullip,Male,Sacramento,California,508.09
+91,Lucas,Miller,Male,Atlanta,Georgia,691.56
+92,Sai,Jones,Female,Kansas City,Missouri,1117.35
+93,Diya,Jackson,Male,Pittsburgh,Pennsylvania,957.37
+94,Oliver,Williams,Male,Dallas,Texas,1603.02
+95,Kavya,MacWhan,Female,Reading,Pennsylvania,193.79
+96,Charlie,Westrip,Male,Atlanta,Georgia,87.08
+97,Mikol,Jackson,Male,Washington,District of Columbia,1406.02
+98,Evelyn,Thomas,Female,Sacramento,California,352.06
+99,Mia,Molyneaux,Female,Washington,District of Columbia,155.47
+100,Marietta,Brown,Male,Dallas,Texas,127.08
+101,Ananya,Garcia,Male,Memphis,Tennessee,592.8
+102,Sari,Jones,Male,El Paso,Texas,651.41
+103,Sai,Birt,Female,Carol Stream,Illinois,1296.06
+104,Romain,Cullip,Female,Indianapolis,Indiana,1210.28
+105,Arjun,MacWhan,Male,Cincinnati,Ohio,477.85
+106,Arjun,Heball,Female,San Antonio,Texas,1856.44
+107,Arjun,de Villier,Male,San Antonio,Texas,1333.02
+108,Harper,Heckle,Male,Savannah,Georgia,94.9
+109,Logan,Birt,Female,Atlanta,Georgia,1543.38
+110,Aarav,Molyneaux,Male,El Paso,Texas,1369.92
+111,Bob,Hernandez,Male,Denver,Colorado,1141.85
+112,Arjun,de Villier,Male,Denver,Colorado,609.84
+113,Emma,Heball,Female,El Paso,Texas,1825.94
+114,Mason,Martina,Female,Cincinnati,Ohio,829.93
+115,Jacob,Heball,Female,Washington,District of Columbia,437.4
+116,Olivia,Garcia,Male,Indianapolis,Indiana,493.8
+117,Cosimo,Malpas,Male,Dallas,Texas,952.32
+118,Marietta,Martinez,Female,Washington,District of Columbia,992.64
+119,Alice,Anderson,Male,Washington,District of Columbia,716.83
+120,Magdalena,Garcia,Female,Dallas,Texas,1155.82
+121,Lucas,Southcott,Female,Dallas,Texas,633.2
+122,Harper,Pankettman,Male,Washington,District of Columbia,181.74
+123,Amelia,Poulden,Female,New York City,New York,1329.66
+124,Logan,de Villier,Male,El Paso,Texas,779.91
+125,Diya,Jackson,Male,Atlanta,Georgia,725.24
+126,Olivia,Jackson,Female,Atlanta,Georgia,248.17
+127,Roarke,Jackson,Male,Atlanta,Georgia,187.44
+128,Vihaan,Hernandez,Female,New York City,New York,570.22
+129,Olivia,Rodriguez,Female,Washington,District of Columbia,1521.12
+130,Mia,Lopez,Female,Washington,District of Columbia,185.71
+131,Olivia,Williams,Female,El Paso,Texas,963.52
+132,Emma,Gonzalez,Male,Memphis,Tennessee,761.49
+133,Mikaela,Taylor,Male,Savannah,Georgia,805.17
+134,Emma,Thomas,Female,Indianapolis,Indiana,840.96
+135,Arjun,Hernandez,Female,Denver,Colorado,1176.23
+136,David,Westrip,Male,Denver,Colorado,745.8
+137,Isabella,Anderson,Male,New York City,New York,131.88
+138,Cosimo,Johnson,Male,Baltimore,Maryland,418.55
+139,Liam,Anderson,Male,Baltimore,Maryland,302.68
+140,Lucas,Davis,Female,Kansas City,Missouri,681.31
+141,Elmore,Alman,Male,New Orleans,Louisiana,2049.03
+142,Natale,Smith,Female,Houston,Texas,1064.17
+143,Bob,Birt,Female,Baltimore,Maryland,1065.32
+144,Elijah,Jackson,Female,Carol Stream,Illinois,1019.46
+145,Elmore,MacWhan,Male,New York City,New York,183.85
+146,Diya,Garcia,Male,Indianapolis,Indiana,300.49
+147,Cosimo,Davis,Female,Washington,District of Columbia,1249.91
+148,Mikol,Thomas,Female,Savannah,Georgia,716.88
+149,Ananya,Gonzalez,Male,Baltimore,Maryland,131.55
+150,Bambi,Jackson,Female,Washington,District of Columbia,426.6
+151,Diya,Johnson,Male,San Diego,California,194.12
+152,Charlie,Miller,Female,Washington,District of Columbia,346.63
+153,Merrili,Brown,Male,Baltimore,Maryland,1520.48
+154,Charlie,Heckle,Male,Baltimore,Maryland,746.49
+155,Lucas,Martina,Female,Cincinnati,Ohio,3285.29
+156,Harper,Martinez,Male,Kansas City,Missouri,1251.22
+157,Marietta,Althorpe,Male,Washington,District of Columbia,1652.4
+158,Emma,Jackson,Male,Dallas,Texas,1403.61
+159,Jacob,Johnson,Male,Houston,Texas,911.18
+160,Arjun,Smith,Female,Washington,District of Columbia,176.34
+161,Elmore,Rodriguez,Male,Sacramento,California,168.36
+162,Harper,Garcia,Female,Dallas,Texas,284.96
+163,Elijah,Jackson,Female,Houston,Texas,1037.6
+164,Elijah,Davis,Male,Houston,Texas,148.62
+165,Elijah,Miller,Male,New Orleans,Louisiana,402.14
+166,Sai,Pankettman,Female,Dallas,Texas,313.68
+167,Eva,Southcott,Female,New Orleans,Louisiana,245.2
+168,Enrichetta,Williams,Female,Houston,Texas,232.29
+169,Eva,Malpas,Female,New York City,New York,365.5
+170,Cosimo,Birt,Male,Denver,Colorado,1716.92
+171,Magdalena,Hernandez,Male,Houston,Texas,211.08
+172,Mikaela,Hernandez,Female,Dallas,Texas,1113.0
+173,Vihaan,Williams,Male,Denver,Colorado,118.44
+174,Vivaan,Heball,Female,El Paso,Texas,125.4
+175,Evelyn,Southcott,Male,Atlanta,Georgia,676.0
+176,Logan,Smith,Female,Pittsburgh,Pennsylvania,1102.65
+177,Aarav,MacWhan,Male,Houston,Texas,970.46
+178,Enrichetta,Heball,Male,Carol Stream,Illinois,399.39
+179,Merrili,Poulden,Male,Dallas,Texas,869.52
+180,Jacob,Southcott,Male,Waterbury,Connecticut,855.92
+181,Winonah,Martinez,Female,Baltimore,Maryland,604.65
+182,Tine,Birt,Male,Waterbury,Connecticut,1007.04
+183,Ethan,Gonzalez,Male,Kansas City,Missouri,465.04
+184,Evelyn,Jones,Male,El Paso,Texas,855.61
+185,Ethan,Brown,Male,Denver,Colorado,1230.3
+186,Mason,MacWhan,Female,El Paso,Texas,638.46
+187,Enrichetta,Cullip,Male,Carol Stream,Illinois,2058.87
+188,Oliver,Martinez,Female,Pittsburgh,Pennsylvania,1919.89
+189,Mikol,Rodriguez,Male,Dallas,Texas,236.9
+190,David,Southcott,Female,Indianapolis,Indiana,623.37
+191,Evelyn,Williams,Male,Washington,District of Columbia,168.07
+192,Mia,Martina,Male,Pittsburgh,Pennsylvania,643.28
+193,Isabella,Heball,Female,San Antonio,Texas,941.75
+194,Noah,Wilson,Female,Washington,District of Columbia,457.93
+195,Tobit,Miller,Female,Pittsburgh,Pennsylvania,1538.64
+196,Mikaela,Hernandez,Male,Carol Stream,Illinois,184.08
+197,Liam,Wilson,Male,Washington,District of Columbia,3081.96
+198,Magdalena,Malpas,Female,Denver,Colorado,755.37
+199,Eva,Taylor,Male,Dallas,Texas,1048.59
+200,Issiah,Hernandez,Female,San Diego,California,485.1
+201,Noah,Alman,Female,Washington,District of Columbia,32.0
+202,Merrili,Garcia,Female,Indianapolis,Indiana,404.7
+203,Ethan,Malpas,Female,New Orleans,Louisiana,599.32
+204,Evelyn,Thomas,Female,El Paso,Texas,330.54
+205,Mason,Lopez,Male,New York City,New York,68.32
+206,Bob,Heckle,Male,Pittsburgh,Pennsylvania,2249.3
+207,Vihaan,Miller,Female,San Antonio,Texas,260.67
+208,Issiah,Wilson,Male,Houston,Texas,1984.52
+209,Bob,Martina,Male,El Paso,Texas,246.42
+210,Vihaan,Standbrooke,Male,Washington,District of Columbia,379.05
+211,Bob,Hernandez,Female,Savannah,Georgia,485.44
+212,Aarav,Taylor,Female,Sacramento,California,996.65
+213,Arjun,Jones,Female,New Orleans,Louisiana,631.26
+214,Mason,Alman,Male,Sacramento,California,343.74
+215,Vivaan,Westrip,Male,Reading,Pennsylvania,392.04
+216,Bob,Althorpe,Male,Washington,District of Columbia,39.81
+217,Roarke,Miller,Male,Washington,District of Columbia,934.79
+218,Mikaela,Anderson,Female,Indianapolis,Indiana,809.63
+219,Mason,Moore,Female,Indianapolis,Indiana,3444.14
+220,Merrili,Brown,Male,New York City,New York,218.8
+221,Marietta,Lopez,Male,Atlanta,Georgia,785.43
+222,Mason,Davis,Male,Sacramento,California,543.39
+223,Aarav,Standbrooke,Female,Houston,Texas,636.68
+224,Natale,Lopez,Female,El Paso,Texas,909.6
+225,Vivaan,Brown,Male,Reading,Pennsylvania,496.32
+226,David,Standbrooke,Female,Dallas,Texas,323.67
+227,Sai,Pankettman,Male,San Antonio,Texas,785.8
+228,Olivia,Malpas,Male,Washington,District of Columbia,199.72
+229,Emma,Cullip,Female,Washington,District of Columbia,93.75
+230,Enrichetta,Martina,Male,San Diego,California,997.0
+231,Logan,Moore,Male,Atlanta,Georgia,889.98
+232,Diya,Anderson,Female,San Diego,California,1560.6
+233,Romain,Standbrooke,Male,Washington,District of Columbia,1351.39
+234,Aditya,Anderson,Female,Indianapolis,Indiana,447.39
+235,Ethan,Hernandez,Male,Memphis,Tennessee,197.18
+236,Aarav,Smith,Male,New Orleans,Louisiana,1661.4
+237,Harper,Southcott,Male,El Paso,Texas,129.36
+238,Lucas,Althorpe,Male,New York City,New York,683.3
+239,David,Martina,Male,Atlanta,Georgia,120.76
+240,Mia,Molyneaux,Male,Denver,Colorado,1165.58
+241,Tine,Miller,Female,New York City,New York,35.08
+242,Ava,Thomas,Male,Washington,District of Columbia,341.01
+243,Mikaela,Standbrooke,Male,Atlanta,Georgia,1350.14
+244,Amelia,Garcia,Male,Dallas,Texas,1384.91
+245,Mia,Alman,Male,Atlanta,Georgia,178.49
+246,Mikaela,Malpas,Male,El Paso,Texas,475.1
+247,Aditya,Jackson,Female,Dallas,Texas,101.85
+248,Elijah,Jones,Male,Cincinnati,Ohio,448.09
+249,Arjun,MacWhan,Female,Houston,Texas,536.64
+250,Bambi,Malpas,Female,Atlanta,Georgia,320.48
+251,Enrichetta,de Villier,Male,Denver,Colorado,1140.23
+252,Ethan,Williams,Male,Baltimore,Maryland,1211.65
+253,Sari,Westrip,Male,Atlanta,Georgia,993.33
+254,Eva,Taylor,Female,Pittsburgh,Pennsylvania,452.15
+255,Harper,Lopez,Male,Waterbury,Connecticut,876.76
+256,Tine,Pankettman,Female,Denver,Colorado,121.32
+257,Harper,McSperrin,Female,Reading,Pennsylvania,1326.42
+258,Magdalena,Davis,Female,Baltimore,Maryland,37.5
+259,Enrichetta,Davis,Male,Washington,District of Columbia,389.22
+260,Ava,Taylor,Female,Houston,Texas,595.71
+261,Arjun,Poulden,Male,San Antonio,Texas,3090.1
+262,Enrichetta,Birt,Male,Savannah,Georgia,1221.78
+263,Charlie,Jones,Male,Sacramento,California,1266.4
+264,Winonah,Moore,Female,Washington,District of Columbia,353.13
+265,Elmore,de Villier,Female,Pittsburgh,Pennsylvania,276.24
+266,Ava,Molyneaux,Female,Washington,District of Columbia,590.09
+267,Mason,Molyneaux,Male,Memphis,Tennessee,490.88
+268,Liam,Johnson,Female,Denver,Colorado,427.4
+269,Isabella,Standbrooke,Male,San Antonio,Texas,388.5
+270,Ava,Molyneaux,Male,New Orleans,Louisiana,435.86
+271,Charlie,Johnson,Female,Cincinnati,Ohio,283.11
+272,Cosimo,Pankettman,Male,Cincinnati,Ohio,979.78
+273,Tine,Birt,Male,Memphis,Tennessee,335.7
+274,Tobit,Gonzalez,Female,Kansas City,Missouri,580.01
+275,Elijah,Thomas,Male,New Orleans,Louisiana,477.12
+276,Ethan,Wilson,Male,Washington,District of Columbia,419.76
+277,Logan,Lopez,Male,Pittsburgh,Pennsylvania,18.88
+278,Arjun,Thomas,Male,Dallas,Texas,482.79
+279,Roarke,Southcott,Female,Kansas City,Missouri,264.48
+280,Mikaela,Alman,Female,San Diego,California,1007.24
+281,Bob,Anderson,Male,Houston,Texas,1674.92
+282,Ethan,Anderson,Male,El Paso,Texas,1271.78
+283,Harper,Williams,Male,Atlanta,Georgia,69.15
+284,Ethan,Taylor,Female,San Antonio,Texas,597.44
+285,Mason,Johnson,Female,El Paso,Texas,1252.7
+286,Winonah,Molyneaux,Female,Washington,District of Columbia,1115.26
+287,Enrichetta,Heckle,Male,New Orleans,Louisiana,1149.1
+288,Olivia,de Villier,Male,Baltimore,Maryland,280.32
+289,Emma,Pankettman,Male,El Paso,Texas,904.42
+290,Logan,Hernandez,Female,New York City,New York,172.13
+291,Sai,de Villier,Male,Waterbury,Connecticut,1551.08
+292,Bob,Jackson,Female,San Antonio,Texas,1337.12
+293,Tobit,Brown,Female,Cincinnati,Ohio,884.4
+294,Eva,Southcott,Male,New York City,New York,2010.75
+295,Emma,Standbrooke,Male,New York City,New York,1217.45
+296,Sophia,Miller,Male,Washington,District of Columbia,790.06
+297,Diya,Poulden,Male,Memphis,Tennessee,309.84
+298,Lucas,Gonzalez,Male,Washington,District of Columbia,1215.04
+299,Charlie,Davis,Female,Washington,District of Columbia,1221.29
+300,Cosimo,Molyneaux,Male,Memphis,Tennessee,1834.29
+301,Noah,Thomas,Male,Indianapolis,Indiana,1552.03
+302,Ananya,Williams,Female,Memphis,Tennessee,134.08
+303,Romain,Wilson,Female,Sacramento,California,280.95
+304,Kavya,Heckle,Male,Sacramento,California,1313.89
+305,Emma,Martinez,Female,Houston,Texas,697.9
+306,Tine,Gonzalez,Female,New York City,New York,383.86
+307,David,Poulden,Female,Denver,Colorado,1460.7
+308,Emma,de Villier,Female,Houston,Texas,1892.13
+309,David,Williams,Male,Pittsburgh,Pennsylvania,3409.54
+310,Magdalena,Jackson,Female,Reading,Pennsylvania,843.37
+311,Harper,Miller,Male,Savannah,Georgia,1217.45
+312,Harper,Smith,Female,Washington,District of Columbia,581.29
+313,Magdalena,Taylor,Female,Atlanta,Georgia,138.7
+314,Charlie,Jackson,Male,El Paso,Texas,991.83
+315,Alice,Heckle,Male,Atlanta,Georgia,737.64
+316,Amelia,Martina,Female,New York City,New York,220.8
+317,Vivaan,Wilson,Female,El Paso,Texas,570.48
+318,Vivaan,Martinez,Male,Baltimore,Maryland,1179.6
+319,Winonah,Jones,Female,Denver,Colorado,1531.93
+320,Vihaan,Williams,Female,Reading,Pennsylvania,113.28
+321,Eva,Althorpe,Male,Washington,District of Columbia,1041.6
+322,Magdalena,Poulden,Male,Washington,District of Columbia,6103.42
+323,Isabella,Davis,Male,Houston,Texas,729.47
+324,Merrili,Alman,Female,Washington,District of Columbia,128.73
+325,Issiah,Alman,Male,Dallas,Texas,1344.88
+326,Mikol,Heball,Female,Savannah,Georgia,419.89
+327,Mikol,Gonzalez,Male,El Paso,Texas,313.68
+328,Cosimo,Pankettman,Female,El Paso,Texas,388.79
+329,Tine,Gonzalez,Male,Pittsburgh,Pennsylvania,376.16
+330,Emma,Smith,Male,Denver,Colorado,1067.68
+331,Emma,Jones,Female,Pittsburgh,Pennsylvania,263.2
+332,Noah,Wilson,Male,Atlanta,Georgia,786.86
+333,David,Brown,Female,Carol Stream,Illinois,438.05
+334,Ananya,Moore,Female,El Paso,Texas,2353.47
+335,Logan,Davis,Female,Houston,Texas,1322.6
+336,Sai,Malpas,Female,San Antonio,Texas,2276.17
+337,Issiah,Hernandez,Male,New Orleans,Louisiana,916.88
+338,David,Martina,Female,Atlanta,Georgia,1062.36
+339,Natale,Thomas,Female,Pittsburgh,Pennsylvania,848.08
+340,Tobit,Williams,Male,Washington,District of Columbia,286.35
+341,Mia,Davis,Male,El Paso,Texas,1119.82
+342,Charlie,Althorpe,Female,Washington,District of Columbia,2549.32
+343,Mia,Althorpe,Male,San Antonio,Texas,621.27
+344,Jacob,Rodriguez,Female,New York City,New York,1046.58
+345,Merrili,Heball,Female,San Antonio,Texas,40.14
+346,Alice,Malpas,Female,Washington,District of Columbia,1167.63
+347,Elmore,Jackson,Male,Kansas City,Missouri,544.09
+348,Winonah,Wilson,Male,Kansas City,Missouri,1262.46
+349,Sari,Anderson,Male,Washington,District of Columbia,263.21
+350,Enrichetta,Martinez,Male,Washington,District of Columbia,2042.08
+351,Sophia,Westrip,Female,Washington,District of Columbia,2419.24
+352,Bambi,Williams,Female,Kansas City,Missouri,963.23
+353,Charlie,Garcia,Male,Dallas,Texas,1303.88
+354,Lucas,Heckle,Male,Pittsburgh,Pennsylvania,456.08
+355,Issiah,McSperrin,Female,Houston,Texas,745.45
+356,Elmore,Garcia,Male,Baltimore,Maryland,554.69
+357,Tine,Smith,Male,Sacramento,California,321.74
+358,Kavya,Althorpe,Male,Denver,Colorado,526.24
+359,Mikaela,Pankettman,Female,Savannah,Georgia,695.15
+360,Aditya,Johnson,Male,El Paso,Texas,420.66
+361,Diya,Westrip,Female,Carol Stream,Illinois,405.0
+362,Kavya,Westrip,Male,Washington,District of Columbia,1728.84
+363,Mikol,Smith,Female,Sacramento,California,693.72
+364,Kavya,McSperrin,Male,New Orleans,Louisiana,856.71
+365,Magdalena,Davis,Male,San Diego,California,552.12
+366,Jacob,Southcott,Male,San Diego,California,618.02
+367,Logan,Martina,Male,Dallas,Texas,1328.0
+368,David,Jones,Male,Houston,Texas,634.92
+369,Cosimo,Standbrooke,Male,Atlanta,Georgia,107.0
+370,Vihaan,Hernandez,Male,Denver,Colorado,761.3
+371,Eva,Alman,Male,Sacramento,California,479.78
+372,Harper,Smith,Female,New York City,New York,74.31
+373,Elijah,Jones,Male,New York City,New York,730.4
+374,Noah,Brown,Female,Dallas,Texas,870.47
+375,Kavya,Alman,Female,Atlanta,Georgia,669.12
+376,Mikaela,Standbrooke,Male,El Paso,Texas,263.59
+377,Vivaan,Standbrooke,Female,New Orleans,Louisiana,541.32
+378,Aditya,Thomas,Female,Cincinnati,Ohio,1305.41
+379,Noah,Miller,Female,El Paso,Texas,646.8
+380,Bob,Davis,Male,San Antonio,Texas,1090.24
+381,Romain,Malpas,Male,Kansas City,Missouri,7.3
+382,Winonah,Martina,Male,Dallas,Texas,570.42
+383,Tobit,Smith,Female,El Paso,Texas,392.22
+384,Alice,Heckle,Female,Washington,District of Columbia,1287.3
+385,Cosimo,Johnson,Female,Washington,District of Columbia,830.33
+386,Marietta,de Villier,Male,Memphis,Tennessee,1032.64
+387,Roarke,Rodriguez,Female,Savannah,Georgia,555.45
+388,Ananya,MacWhan,Male,Washington,District of Columbia,589.42
+389,Kavya,Heckle,Female,Memphis,Tennessee,137.82
+390,Tine,Heckle,Male,Washington,District of Columbia,245.61
+391,Aditya,MacWhan,Female,Pittsburgh,Pennsylvania,911.09
+392,Enrichetta,Davis,Female,Memphis,Tennessee,174.2
+393,Noah,Malpas,Male,Atlanta,Georgia,1616.19
+394,Ava,Anderson,Male,Washington,District of Columbia,579.6
+395,Aarav,McSperrin,Female,Pittsburgh,Pennsylvania,600.78
+396,Isha,Martinez,Male,Savannah,Georgia,247.3
+397,Bambi,Hernandez,Female,Dallas,Texas,1412.35
+398,Sari,Lopez,Female,El Paso,Texas,1003.8
+399,Charlie,Southcott,Female,Washington,District of Columbia,522.61
+400,David,Martina,Male,Pittsburgh,Pennsylvania,164.64
+401,Elmore,Jackson,Male,Pittsburgh,Pennsylvania,652.62
+402,Vihaan,de Villier,Male,Baltimore,Maryland,2896.01
+403,Eva,Martina,Female,Memphis,Tennessee,1176.28
+404,Issiah,MacWhan,Male,New Orleans,Louisiana,796.36
+405,Ethan,Heball,Male,Carol Stream,Illinois,2064.06
+406,Jacob,Cullip,Male,Dallas,Texas,1301.0
+407,Lucas,Smith,Female,Pittsburgh,Pennsylvania,220.02
+408,Tine,Alman,Male,New York City,New York,693.94
+409,Winonah,Southcott,Female,New York City,New York,487.92
+410,Romain,Martina,Female,Indianapolis,Indiana,678.36
+411,Enrichetta,Westrip,Female,San Diego,California,980.65
+412,Mikol,Rodriguez,Female,Waterbury,Connecticut,456.0
+413,Bob,Poulden,Female,Houston,Texas,406.38
+414,Marietta,Taylor,Female,Denver,Colorado,136.62
+415,Romain,Martinez,Male,Sacramento,California,1047.48
+416,Harper,Taylor,Female,Washington,District of Columbia,3205.59
+417,Issiah,Hernandez,Female,Dallas,Texas,94.58
+418,Marietta,Brown,Female,Denver,Colorado,1025.4
+419,Charlie,Jackson,Female,Washington,District of Columbia,1824.73
+420,Jacob,Garcia,Female,Indianapolis,Indiana,323.4
+421,Winonah,Standbrooke,Female,Washington,District of Columbia,410.34
+422,Evelyn,Malpas,Male,El Paso,Texas,173.88
+423,Vihaan,Martinez,Male,Baltimore,Maryland,2518.92
+424,Ava,Gonzalez,Male,Washington,District of Columbia,784.14
+425,Elijah,Poulden,Male,Reading,Pennsylvania,432.92
+426,Sari,Moore,Male,San Antonio,Texas,218.74
+427,Isha,Gonzalez,Male,Washington,District of Columbia,1143.6
+428,Sai,Heckle,Male,San Antonio,Texas,392.54
+429,Cosimo,Poulden,Female,Cincinnati,Ohio,782.14
+430,Aarav,Taylor,Male,Memphis,Tennessee,486.65
+431,Mikaela,Jones,Female,Carol Stream,Illinois,315.88
+432,Vivaan,Heball,Female,San Antonio,Texas,1287.34
+433,Ananya,Heball,Male,Pittsburgh,Pennsylvania,507.54
+434,Marietta,Rodriguez,Male,New York City,New York,225.39
+435,Lucas,MacWhan,Male,San Antonio,Texas,794.24
+436,Marietta,Pankettman,Female,Waterbury,Connecticut,498.46
+437,Olivia,Brown,Male,Pittsburgh,Pennsylvania,129.7
+438,Winonah,Lopez,Male,San Diego,California,814.59
+439,Mikaela,MacWhan,Female,Houston,Texas,482.79
+440,Oliver,Standbrooke,Female,Memphis,Tennessee,1140.72
+441,Issiah,Taylor,Male,Savannah,Georgia,1059.14
+442,David,Miller,Male,El Paso,Texas,2722.24
+443,Marietta,Birt,Male,El Paso,Texas,1321.18
+444,Ethan,Brown,Male,Denver,Colorado,425.02
+445,Jacob,Cullip,Male,Sacramento,California,1165.86
+446,Harper,Molyneaux,Female,Pittsburgh,Pennsylvania,882.15
+447,David,Birt,Female,Washington,District of Columbia,1098.24
+448,Tobit,Standbrooke,Female,Houston,Texas,304.92
+449,Sophia,Anderson,Female,Pittsburgh,Pennsylvania,231.42
+450,Charlie,Pankettman,Male,Pittsburgh,Pennsylvania,2400.55
+451,Issiah,Martina,Female,San Diego,California,530.54
+452,Winonah,Molyneaux,Female,San Antonio,Texas,167.15
+453,Ethan,Molyneaux,Female,Cincinnati,Ohio,1562.85
+454,Cosimo,de Villier,Female,Baltimore,Maryland,396.77
+455,Ava,Rodriguez,Male,Cincinnati,Ohio,1288.51
+456,Emma,Westrip,Male,Denver,Colorado,549.78
+457,Tine,Malpas,Male,Cincinnati,Ohio,2707.74
+458,Mia,Jones,Male,Washington,District of Columbia,1209.2
+459,Diya,Poulden,Female,Dallas,Texas,440.62
+460,Magdalena,Miller,Male,Denver,Colorado,2892.04
+461,Vivaan,Taylor,Female,New Orleans,Louisiana,406.09
+462,Tine,MacWhan,Female,San Diego,California,1488.95
+463,Aditya,Molyneaux,Male,Washington,District of Columbia,960.22
+464,Elijah,Molyneaux,Male,Pittsburgh,Pennsylvania,849.99
+465,Romain,Jackson,Female,Dallas,Texas,1171.92
+466,Issiah,Althorpe,Female,Memphis,Tennessee,125.92
+467,Enrichetta,Hernandez,Male,Carol Stream,Illinois,711.44
+468,Ava,Johnson,Male,Pittsburgh,Pennsylvania,1442.48
+469,Sari,Thomas,Female,Pittsburgh,Pennsylvania,201.52
+470,Winonah,Westrip,Male,Atlanta,Georgia,1203.06
+471,Vivaan,Heckle,Female,Sacramento,California,767.01
+472,Sai,Wilson,Male,New Orleans,Louisiana,646.2
+473,Lucas,Jones,Male,San Antonio,Texas,1261.6
+474,Logan,McSperrin,Male,Denver,Colorado,1024.85
+475,Mia,Malpas,Male,Atlanta,Georgia,753.87
+476,Arjun,Martina,Male,Washington,District of Columbia,1354.6
+477,Diya,Garcia,Male,El Paso,Texas,1110.3
+478,Romain,Williams,Female,El Paso,Texas,123.13
+479,Harper,de Villier,Male,Atlanta,Georgia,419.07
+480,Magdalena,Williams,Male,Indianapolis,Indiana,298.66
+481,Charlie,Cullip,Male,Denver,Colorado,274.16
+482,Ananya,Southcott,Male,Dallas,Texas,713.65
+483,Alice,Martina,Female,Washington,District of Columbia,8.77
+484,Arjun,Althorpe,Male,Atlanta,Georgia,566.26
+485,Logan,Williams,Female,Carol Stream,Illinois,221.26
+486,Mikol,Alman,Male,Atlanta,Georgia,731.34
+487,Eva,Cullip,Female,Baltimore,Maryland,2102.8
+488,Sophia,Southcott,Male,Carol Stream,Illinois,114.3
+489,Vihaan,Pankettman,Female,Washington,District of Columbia,719.13
+490,Isabella,Miller,Male,Cincinnati,Ohio,187.28
+491,Winonah,Poulden,Male,Waterbury,Connecticut,1785.23
+492,Isha,Garcia,Female,Houston,Texas,953.02
+493,Aditya,Molyneaux,Female,Washington,District of Columbia,1190.4
+494,Isabella,MacWhan,Female,Reading,Pennsylvania,310.31
+495,Charlie,Williams,Male,New Orleans,Louisiana,416.8
+496,Elijah,Brown,Female,Denver,Colorado,1418.73
+497,Magdalena,Davis,Female,Pittsburgh,Pennsylvania,388.0
+498,Noah,Taylor,Female,El Paso,Texas,1785.3
+499,Winonah,Jones,Male,Carol Stream,Illinois,74.84
+500,Lucas,Jackson,Female,Denver,Colorado,140.6
+501,Magdalena,Davis,Female,Washington,District of Columbia,836.28
+502,Amelia,Poulden,Female,San Diego,California,133.4
+503,Issiah,de Villier,Male,Indianapolis,Indiana,131.88
+504,Isha,MacWhan,Male,Carol Stream,Illinois,2785.0
+505,Bob,Martinez,Female,New York City,New York,2175.93
+506,Mason,de Villier,Male,Washington,District of Columbia,2153.56
+507,Sophia,Heckle,Female,Indianapolis,Indiana,1098.5
+508,Alice,Garcia,Male,Indianapolis,Indiana,361.1
+509,Bob,Alman,Male,Denver,Colorado,687.36
+510,Mikol,Gonzalez,Female,Cincinnati,Ohio,616.68
+511,Elmore,Smith,Male,Sacramento,California,388.08
+512,Aditya,de Villier,Male,Houston,Texas,945.1
+513,Diya,Anderson,Female,Washington,District of Columbia,103.2
+514,Sai,MacWhan,Female,Washington,District of Columbia,508.8
+515,Tobit,de Villier,Female,Dallas,Texas,135.16
+516,Magdalena,Birt,Male,Kansas City,Missouri,358.94
+517,Kavya,Garcia,Male,El Paso,Texas,510.4
+518,Roarke,Molyneaux,Female,Dallas,Texas,829.15
+519,Logan,Garcia,Male,Pittsburgh,Pennsylvania,146.1
+520,Ava,Jones,Male,Dallas,Texas,1081.29
+521,Liam,Alman,Male,El Paso,Texas,734.58
+522,Tine,Wilson,Female,Pittsburgh,Pennsylvania,1103.28
+523,Sari,Heball,Female,Atlanta,Georgia,1779.99
+524,Ananya,Cullip,Female,Cincinnati,Ohio,225.45
+525,David,Martinez,Female,Reading,Pennsylvania,1958.97
+526,David,Molyneaux,Male,El Paso,Texas,122.78
+527,Winonah,MacWhan,Male,Reading,Pennsylvania,514.22
+528,Tine,Althorpe,Male,Reading,Pennsylvania,234.17
+529,Merrili,Southcott,Male,Carol Stream,Illinois,795.87
+530,Winonah,Birt,Male,Cincinnati,Ohio,245.1
+531,Ava,Pankettman,Male,Cincinnati,Ohio,1824.8
+532,Enrichetta,Southcott,Male,Cincinnati,Ohio,1255.35
+533,Tine,Birt,Female,San Antonio,Texas,1429.28
+534,Charlie,Heball,Female,Washington,District of Columbia,567.81
+535,Olivia,Moore,Male,Waterbury,Connecticut,482.41
+536,Tine,Molyneaux,Male,Pittsburgh,Pennsylvania,974.41
+537,Mason,Cullip,Female,Baltimore,Maryland,312.5
+538,Magdalena,Pankettman,Female,Atlanta,Georgia,144.72
+539,Emma,Wilson,Female,Washington,District of Columbia,267.26
+540,Cosimo,Hernandez,Male,Denver,Colorado,664.2
+541,Aarav,Garcia,Female,Denver,Colorado,1245.86
+542,Bambi,de Villier,Male,Houston,Texas,1063.62
+543,Sari,Pankettman,Male,Atlanta,Georgia,1560.0
+544,Enrichetta,Rodriguez,Male,Dallas,Texas,1237.81
+545,Ananya,de Villier,Male,Denver,Colorado,321.0
+546,Bambi,Martinez,Male,Atlanta,Georgia,2082.93
+547,Lucas,Gonzalez,Male,Waterbury,Connecticut,260.03
+548,Ava,Jackson,Female,El Paso,Texas,996.59
+549,Jacob,Garcia,Male,New York City,New York,71.28
+550,Evelyn,Southcott,Male,New York City,New York,149.13
+551,Sai,Martina,Male,Denver,Colorado,1600.12
+552,Oliver,Jackson,Male,Denver,Colorado,3698.5
+553,Ananya,Davis,Male,Cincinnati,Ohio,114.41
+554,David,Hernandez,Male,Indianapolis,Indiana,419.04
+555,Elmore,Jones,Male,New York City,New York,287.4
+556,Jacob,Cullip,Female,San Antonio,Texas,493.79
+557,Vivaan,Heckle,Female,Washington,District of Columbia,601.6
+558,Isha,Thomas,Male,Dallas,Texas,135.87
+559,Arjun,Malpas,Female,Sacramento,California,1431.45
+560,Diya,Jackson,Female,Washington,District of Columbia,915.85
+561,Sophia,Martina,Female,Cincinnati,Ohio,329.7
+562,Bambi,Poulden,Female,San Diego,California,928.09
+563,Ethan,de Villier,Female,Memphis,Tennessee,1306.06
+564,Sari,Birt,Female,Denver,Colorado,1471.17
+565,Kavya,Rodriguez,Female,Cincinnati,Ohio,932.04
+566,Mikol,Jones,Male,Houston,Texas,356.37
+567,Mikol,Standbrooke,Male,Washington,District of Columbia,890.52
+568,Alice,Martinez,Male,Washington,District of Columbia,635.72
+569,Amelia,Heckle,Male,San Diego,California,58.72
+570,Olivia,Malpas,Male,Savannah,Georgia,1067.88
+571,Tobit,Westrip,Male,Washington,District of Columbia,163.34
+572,Elijah,Johnson,Female,Pittsburgh,Pennsylvania,387.57
+573,Charlie,Anderson,Female,Memphis,Tennessee,406.2
+574,Bambi,Moore,Female,Carol Stream,Illinois,1395.42
+575,Romain,Cullip,Male,Denver,Colorado,724.66
+576,Noah,MacWhan,Male,Cincinnati,Ohio,511.36
+577,Winonah,Davis,Female,San Antonio,Texas,198.8
+578,Sophia,Taylor,Female,Kansas City,Missouri,323.4
+579,Kavya,Althorpe,Female,Washington,District of Columbia,619.84
+580,Magdalena,Martinez,Female,Indianapolis,Indiana,236.36
+581,Mikaela,Martina,Female,Washington,District of Columbia,44.68
+582,Ananya,McSperrin,Male,Kansas City,Missouri,1226.6
+583,Magdalena,Miller,Male,Washington,District of Columbia,3777.81
+584,Bambi,Williams,Male,El Paso,Texas,1134.77
+585,Elijah,Hernandez,Female,Washington,District of Columbia,1981.36
+586,Winonah,MacWhan,Female,Sacramento,California,266.2
+587,Evelyn,Moore,Male,Atlanta,Georgia,1202.94
+588,Mikaela,Westrip,Female,El Paso,Texas,571.54
+589,Ananya,Alman,Male,Sacramento,California,711.59
+590,Diya,Molyneaux,Male,Houston,Texas,565.37
+591,Sai,Anderson,Male,Baltimore,Maryland,1314.88
+592,Merrili,Smith,Male,New Orleans,Louisiana,508.01
+593,Mikol,Johnson,Female,San Diego,California,2841.99
+594,Issiah,Southcott,Male,Washington,District of Columbia,713.0
+595,Eva,Wilson,Female,New York City,New York,581.11
+596,Sai,Cullip,Female,Reading,Pennsylvania,7.56
+597,Olivia,Lopez,Male,Washington,District of Columbia,179.36
+598,Vihaan,Anderson,Male,Houston,Texas,611.45
+599,Mia,Jackson,Female,Indianapolis,Indiana,166.19
+600,Amelia,Wilson,Male,Indianapolis,Indiana,306.2
+601,Isabella,Martina,Female,Houston,Texas,593.41
+602,Vihaan,Anderson,Male,San Diego,California,1749.79
+603,Vivaan,Moore,Female,Sacramento,California,714.17
+604,Marietta,MacWhan,Female,Memphis,Tennessee,513.2
+605,Ananya,Althorpe,Male,Washington,District of Columbia,531.43
+606,Sophia,Heckle,Male,El Paso,Texas,58.88
+607,Eva,Cullip,Female,Cincinnati,Ohio,102.19
+608,Jacob,Martinez,Male,Dallas,Texas,1515.24
+609,Issiah,de Villier,Male,San Diego,California,1109.93
+610,Diya,Althorpe,Male,Atlanta,Georgia,44.7
+611,Ananya,Thomas,Male,New Orleans,Louisiana,339.91
+612,Logan,Cullip,Female,Carol Stream,Illinois,616.64
+613,Arjun,Gonzalez,Female,Sacramento,California,759.61
+614,Oliver,Gonzalez,Male,Baltimore,Maryland,1078.57
+615,Evelyn,Westrip,Female,Dallas,Texas,1048.68
+616,Mia,Heball,Male,Sacramento,California,1065.95
+617,Alice,Taylor,Male,El Paso,Texas,1107.47
+618,Bob,Miller,Female,Kansas City,Missouri,1397.26
+619,Roarke,Althorpe,Female,Carol Stream,Illinois,1347.86
+620,Marietta,Malpas,Male,Reading,Pennsylvania,389.58
+621,Lucas,Poulden,Male,New Orleans,Louisiana,147.59
+622,Logan,Southcott,Male,Waterbury,Connecticut,1479.23
+623,Enrichetta,Birt,Female,Dallas,Texas,168.75
+624,Elijah,Southcott,Male,Indianapolis,Indiana,524.05
+625,Isabella,Davis,Male,Pittsburgh,Pennsylvania,328.99
+626,Mikol,Malpas,Female,Houston,Texas,646.4
+627,Eva,Rodriguez,Male,Pittsburgh,Pennsylvania,196.0
+628,Noah,Martinez,Male,Atlanta,Georgia,121.86
+629,Jacob,Johnson,Male,New York City,New York,231.12
+630,Noah,Althorpe,Male,Dallas,Texas,1422.53
+631,Vivaan,Rodriguez,Male,Washington,District of Columbia,360.82
+632,Eva,Heckle,Female,Denver,Colorado,544.1
+633,Lucas,Pankettman,Female,New Orleans,Louisiana,1084.4
+634,Noah,Alman,Female,Cincinnati,Ohio,618.66
+635,Sari,Williams,Female,Denver,Colorado,1659.75
+636,Evelyn,Davis,Male,Houston,Texas,2591.22
+637,Mikol,Cullip,Male,Sacramento,California,104.85
+638,Charlie,Hernandez,Female,El Paso,Texas,816.75
+639,Arjun,Heball,Male,Carol Stream,Illinois,797.21
+640,Tobit,Poulden,Female,El Paso,Texas,1144.54
+641,Harper,Wilson,Female,San Antonio,Texas,178.42
+642,Merrili,Molyneaux,Male,Memphis,Tennessee,219.8
+643,Diya,Jones,Male,Pittsburgh,Pennsylvania,2482.99
+644,Ethan,Martinez,Male,Kansas City,Missouri,335.05
+645,Vihaan,Althorpe,Male,New York City,New York,2373.11
+646,Eva,Martina,Male,New Orleans,Louisiana,769.3
+647,Logan,Smith,Male,Memphis,Tennessee,1363.88
+648,Sophia,Lopez,Female,Baltimore,Maryland,257.21
+649,Issiah,Malpas,Female,San Diego,California,964.67
+650,Diya,Jackson,Female,Kansas City,Missouri,760.54
+651,Ethan,Heball,Male,Savannah,Georgia,156.68
+652,Amelia,Southcott,Male,Houston,Texas,1173.79
+653,Natale,Molyneaux,Male,Carol Stream,Illinois,473.03
+654,Sai,Martinez,Male,Memphis,Tennessee,1900.25
+655,Emma,Cullip,Female,Sacramento,California,279.84
+656,Sophia,de Villier,Male,Indianapolis,Indiana,3194.78
+657,Vihaan,Jackson,Male,Houston,Texas,738.3
+658,Mia,Alman,Female,Pittsburgh,Pennsylvania,1084.35
+659,Roarke,Jackson,Male,Washington,District of Columbia,793.9
+660,Charlie,Poulden,Male,Dallas,Texas,345.96
+661,Enrichetta,Hernandez,Male,Kansas City,Missouri,1579.6
+662,Vivaan,Martinez,Female,Houston,Texas,247.71
+663,Cosimo,Heball,Female,Houston,Texas,159.24
+664,Natale,Davis,Male,Dallas,Texas,498.72
+665,Ava,Miller,Female,Sacramento,California,516.84
+666,Evelyn,Williams,Female,Carol Stream,Illinois,815.74
+667,Jacob,Thomas,Female,New Orleans,Louisiana,101.01
+668,Isha,Gonzalez,Male,Washington,District of Columbia,1419.3
+669,Merrili,Davis,Male,Pittsburgh,Pennsylvania,534.72
+670,Marietta,Anderson,Female,Sacramento,California,956.68
+671,Tobit,Thomas,Male,Cincinnati,Ohio,1445.26
+672,Isabella,Rodriguez,Female,Sacramento,California,1124.57
+673,Mia,Poulden,Female,Houston,Texas,1442.1
+674,Mikaela,Thomas,Male,Sacramento,California,517.71
+675,Mia,Wilson,Female,Pittsburgh,Pennsylvania,1824.8
+676,Vivaan,Malpas,Female,Denver,Colorado,1107.97
+677,Ava,Cullip,Female,Sacramento,California,405.38
+678,Mikaela,Brown,Male,Carol Stream,Illinois,764.85
+679,Sophia,Birt,Female,Memphis,Tennessee,291.85
+680,Winonah,Miller,Male,Atlanta,Georgia,2049.18
+681,Vivaan,Birt,Female,Carol Stream,Illinois,725.34
+682,Marietta,Southcott,Female,Kansas City,Missouri,1291.0
+683,Tobit,Molyneaux,Female,El Paso,Texas,1351.17
+684,Tobit,Taylor,Male,Pittsburgh,Pennsylvania,1942.75
+685,Enrichetta,Smith,Male,New York City,New York,883.8
+686,Sai,Miller,Male,Memphis,Tennessee,202.81
+687,Elijah,Brown,Male,Dallas,Texas,1934.93
+688,Ava,Williams,Male,San Diego,California,1919.91
+689,Mason,Birt,Female,Dallas,Texas,462.76
+690,Arjun,Pankettman,Male,Denver,Colorado,335.37
+691,Elmore,Thomas,Female,Indianapolis,Indiana,1289.44
+692,Arjun,Heckle,Female,Atlanta,Georgia,1222.13
+693,Winonah,Lopez,Male,New Orleans,Louisiana,985.11
+694,Tobit,Williams,Female,Savannah,Georgia,681.03
+695,Mikaela,Cullip,Female,New Orleans,Louisiana,2099.02
+696,Alice,Gonzalez,Male,El Paso,Texas,887.23
+697,Vivaan,Jones,Male,Carol Stream,Illinois,422.3
+698,Ava,Cullip,Female,Washington,District of Columbia,1119.28
+699,Bambi,Smith,Female,Houston,Texas,1085.58
+700,Mikaela,Standbrooke,Female,New Orleans,Louisiana,459.53
+701,Sophia,Poulden,Female,San Antonio,Texas,267.0
+702,Isabella,Heball,Female,Denver,Colorado,660.17
+703,Enrichetta,Gonzalez,Male,Atlanta,Georgia,468.58
+704,Enrichetta,McSperrin,Female,Carol Stream,Illinois,1042.74
+705,Marietta,Birt,Male,San Antonio,Texas,621.6
+706,Olivia,Jackson,Female,Sacramento,California,1449.29
+707,Romain,Malpas,Male,New Orleans,Louisiana,191.04
+708,Olivia,Heckle,Male,Dallas,Texas,1372.71
+709,Logan,de Villier,Female,El Paso,Texas,981.16
+710,Logan,McSperrin,Male,Cincinnati,Ohio,1312.47
+711,Harper,Smith,Female,Waterbury,Connecticut,56.37
+712,Sophia,Jones,Male,Dallas,Texas,947.64
+713,Vivaan,Alman,Female,Dallas,Texas,288.06
+714,Vihaan,Anderson,Female,El Paso,Texas,815.31
+715,Winonah,Lopez,Male,Kansas City,Missouri,833.25
+716,Arjun,Alman,Female,Dallas,Texas,143.04
+717,Jacob,Lopez,Male,Denver,Colorado,2204.12
+718,Ethan,Johnson,Female,Savannah,Georgia,139.87
+719,Mikol,Williams,Female,Washington,District of Columbia,1679.09
+720,Ava,Miller,Female,Pittsburgh,Pennsylvania,784.29
+721,Marietta,Pankettman,Male,Denver,Colorado,663.65
+722,Winonah,Anderson,Male,Carol Stream,Illinois,949.61
+723,Diya,Lopez,Female,Atlanta,Georgia,996.08
+724,Magdalena,Anderson,Female,Houston,Texas,1198.8
+725,Arjun,Davis,Male,El Paso,Texas,379.47
+726,Magdalena,Taylor,Male,Memphis,Tennessee,561.75
+727,Vivaan,Standbrooke,Male,Baltimore,Maryland,568.25
+728,Mikaela,Rodriguez,Female,El Paso,Texas,1397.4
+729,Ethan,Brown,Male,Houston,Texas,123.66
+730,Amelia,Pankettman,Male,New Orleans,Louisiana,1404.09
+731,Vivaan,Taylor,Female,Washington,District of Columbia,935.55
+732,Elijah,Heckle,Male,New York City,New York,2659.71
+733,Winonah,Wilson,Female,Pittsburgh,Pennsylvania,746.81
+734,Vihaan,Alman,Male,Atlanta,Georgia,518.77
+735,Natale,Alman,Female,Dallas,Texas,190.04
+736,Harper,Taylor,Female,Sacramento,California,831.44
+737,Vivaan,Miller,Female,El Paso,Texas,1326.42
+738,Eva,Pankettman,Male,Denver,Colorado,654.42
+739,Vivaan,Southcott,Female,San Antonio,Texas,517.77
+740,Kavya,McSperrin,Female,Pittsburgh,Pennsylvania,1641.57
+741,Sai,Brown,Male,Washington,District of Columbia,966.29
+742,Vihaan,Anderson,Male,Kansas City,Missouri,689.65
+743,Mia,Jones,Male,El Paso,Texas,938.16
+744,Bob,Southcott,Female,Baltimore,Maryland,1166.68
+745,Arjun,McSperrin,Female,Atlanta,Georgia,1781.04
+746,Noah,Malpas,Female,Baltimore,Maryland,1627.48
+747,Sophia,Malpas,Female,El Paso,Texas,1399.64
+748,David,Johnson,Female,El Paso,Texas,82.18
+749,David,Taylor,Male,Denver,Colorado,1222.13
+750,Tine,Wilson,Male,Washington,District of Columbia,1058.24
+751,Issiah,Birt,Female,Dallas,Texas,1827.98
+752,Tine,Alman,Male,San Antonio,Texas,121.69
+753,Mikaela,Hernandez,Female,Kansas City,Missouri,258.85
+754,Winonah,Williams,Female,Washington,District of Columbia,560.7
+755,Emma,Hernandez,Male,New Orleans,Louisiana,597.22
+756,Lucas,MacWhan,Female,Baltimore,Maryland,150.96
+757,Vivaan,Smith,Male,New Orleans,Louisiana,3206.95
+758,Oliver,Martinez,Female,San Antonio,Texas,270.12
+759,Marietta,Rodriguez,Female,San Diego,California,1038.1
+760,Vivaan,Rodriguez,Female,Denver,Colorado,708.71
+761,Enrichetta,Johnson,Male,San Diego,California,718.29
+762,Emma,Williams,Male,Reading,Pennsylvania,1367.68
+763,Tobit,Southcott,Male,Washington,District of Columbia,668.82
+764,Winonah,Martinez,Male,New York City,New York,511.04
+765,Noah,Rodriguez,Male,Washington,District of Columbia,228.96
+766,Arjun,Birt,Male,Indianapolis,Indiana,1236.5
+767,Isabella,Miller,Female,Sacramento,California,407.33
+768,Logan,Jones,Male,San Diego,California,140.01
+769,Marietta,Westrip,Male,Kansas City,Missouri,350.11
+770,Noah,McSperrin,Female,Savannah,Georgia,104.2
+771,Amelia,Smith,Female,El Paso,Texas,138.39
+772,Elmore,Johnson,Female,Baltimore,Maryland,3178.77
+773,Romain,Johnson,Female,New Orleans,Louisiana,962.9
+774,Aarav,Williams,Female,Washington,District of Columbia,485.1
+775,Diya,Thomas,Female,Memphis,Tennessee,636.15
+776,Tobit,Althorpe,Male,Atlanta,Georgia,510.24
+777,Lucas,MacWhan,Female,San Diego,California,1358.45
+778,Magdalena,Cullip,Male,Denver,Colorado,1695.81
+779,Bob,MacWhan,Male,Dallas,Texas,1616.19
+780,Diya,Gonzalez,Male,El Paso,Texas,440.24
+781,Isha,Molyneaux,Male,Washington,District of Columbia,1098.97
+782,Mia,Smith,Female,Washington,District of Columbia,1294.92
+783,Marietta,Southcott,Male,Cincinnati,Ohio,1412.4
+784,Marietta,Standbrooke,Male,Atlanta,Georgia,141.88
+785,Logan,Anderson,Male,Dallas,Texas,2388.05
+786,Ava,de Villier,Female,San Antonio,Texas,177.84
+787,Cosimo,McSperrin,Male,San Diego,California,493.92
+788,Evelyn,Pankettman,Female,Denver,Colorado,188.82
+789,Emma,Garcia,Female,Indianapolis,Indiana,1295.26
+790,Romain,Thomas,Male,Atlanta,Georgia,763.82
+791,Mikaela,Martinez,Female,Kansas City,Missouri,1817.55
+792,Mason,Alman,Male,Washington,District of Columbia,264.51
+793,Vivaan,Smith,Male,Memphis,Tennessee,4000.33
+794,Ananya,Martina,Female,Savannah,Georgia,1038.17
+795,Lucas,Garcia,Female,Kansas City,Missouri,601.25
+796,Charlie,McSperrin,Male,Pittsburgh,Pennsylvania,404.04
+797,Issiah,Malpas,Female,Cincinnati,Ohio,446.46
+798,Mason,Heball,Male,Atlanta,Georgia,1201.05
+799,David,Garcia,Female,San Diego,California,1268.8
+800,Mason,Miller,Female,Baltimore,Maryland,1182.87
+801,Romain,Westrip,Female,Savannah,Georgia,213.54
+802,David,Jones,Female,Sacramento,California,238.8
+803,Jacob,Jones,Male,Washington,District of Columbia,1120.18
+804,Merrili,Poulden,Female,Pittsburgh,Pennsylvania,1171.35
+805,Vivaan,Althorpe,Female,Washington,District of Columbia,308.52
+806,Arjun,Molyneaux,Female,Dallas,Texas,881.12
+807,Emma,Southcott,Male,New York City,New York,1349.32
+808,Magdalena,Garcia,Male,Memphis,Tennessee,1760.48
+809,Oliver,Pankettman,Male,El Paso,Texas,647.19
+810,Elmore,Standbrooke,Male,El Paso,Texas,349.16
+811,Bambi,de Villier,Male,Washington,District of Columbia,1426.05
+812,Isha,Lopez,Male,New Orleans,Louisiana,1396.93
+813,Evelyn,Gonzalez,Female,San Antonio,Texas,259.4
+814,Charlie,Garcia,Male,Washington,District of Columbia,413.51
+815,Vihaan,Alman,Female,Washington,District of Columbia,260.49
+816,Ananya,Pankettman,Female,Pittsburgh,Pennsylvania,375.3
+817,Bambi,de Villier,Female,New York City,New York,817.93
+818,Magdalena,Poulden,Male,Pittsburgh,Pennsylvania,1326.64
+819,Harper,Althorpe,Male,Houston,Texas,534.0
+820,Elmore,Martina,Female,Reading,Pennsylvania,1184.21
+821,Cosimo,MacWhan,Female,New York City,New York,1526.36
+822,Harper,Thomas,Male,San Diego,California,345.03
+823,Marietta,Martina,Female,Washington,District of Columbia,1111.61
+824,Amelia,Alman,Female,Waterbury,Connecticut,860.85
+825,Mia,Thomas,Female,Savannah,Georgia,352.77
+826,Mikaela,Heckle,Male,Memphis,Tennessee,861.28
+827,Evelyn,Pankettman,Male,Sacramento,California,1246.0
+828,Kavya,Malpas,Male,Dallas,Texas,2008.24
+829,Isha,Hernandez,Female,Carol Stream,Illinois,975.87
+830,Cosimo,Malpas,Male,Memphis,Tennessee,1075.06
+831,Alice,Smith,Male,Dallas,Texas,1388.39
+832,Alice,Standbrooke,Female,Sacramento,California,875.3
+833,Mason,Martinez,Male,Sacramento,California,1069.3
+834,Tine,Westrip,Male,Carol Stream,Illinois,2096.22
+835,Diya,Williams,Male,San Diego,California,429.1
+836,Vihaan,Althorpe,Male,Cincinnati,Ohio,151.02
+837,Sai,Birt,Male,San Diego,California,263.2
+838,Sari,Martina,Male,Dallas,Texas,805.53
+839,Romain,de Villier,Female,Atlanta,Georgia,2015.87
+840,Merrili,Davis,Female,Washington,District of Columbia,889.9
+841,Charlie,Brown,Male,Baltimore,Maryland,419.87
+842,Amelia,Pankettman,Female,Houston,Texas,295.95
+843,Merrili,Moore,Male,Houston,Texas,582.23
+844,Cosimo,Jackson,Female,Dallas,Texas,304.96
+845,Romain,Anderson,Male,El Paso,Texas,1393.15
+846,Romain,Hernandez,Female,Pittsburgh,Pennsylvania,85.95
+847,Tine,Williams,Male,Dallas,Texas,992.23
+848,Bambi,Davis,Female,Washington,District of Columbia,554.82
+849,Sai,Miller,Male,Baltimore,Maryland,124.1
+850,Isabella,Cullip,Female,Atlanta,Georgia,1196.29
+851,Elmore,Westrip,Male,Atlanta,Georgia,1046.97
+852,Sai,Poulden,Female,Houston,Texas,1223.2
+853,Issiah,Jones,Male,Carol Stream,Illinois,336.11
+854,Mikol,Cullip,Female,New York City,New York,495.99
+855,Charlie,Pankettman,Female,Memphis,Tennessee,2548.91
+856,Diya,Jackson,Female,Indianapolis,Indiana,556.96
+857,Alice,Johnson,Male,San Diego,California,2409.78
+858,Bambi,Martinez,Male,Houston,Texas,745.65
+859,Harper,Miller,Male,Memphis,Tennessee,780.94
+860,Sai,Anderson,Male,Sacramento,California,1007.28
+861,Issiah,Anderson,Female,Houston,Texas,1009.0
+862,Winonah,Martina,Female,Denver,Colorado,63.54
+863,Marietta,Jackson,Female,New York City,New York,257.51
+864,Vihaan,Johnson,Male,Washington,District of Columbia,1639.77
+865,Diya,Jackson,Female,Houston,Texas,1853.49
+866,Evelyn,Williams,Female,Washington,District of Columbia,1198.58
+867,Sai,Pankettman,Female,Houston,Texas,599.4
+868,Ananya,Thomas,Male,Pittsburgh,Pennsylvania,460.88
+869,Mason,Molyneaux,Female,Indianapolis,Indiana,319.44
+870,Bambi,Thomas,Female,Washington,District of Columbia,963.2
+871,Mason,Molyneaux,Male,Cincinnati,Ohio,561.89
+872,Natale,McSperrin,Male,Sacramento,California,2976.96
+873,Magdalena,Martinez,Female,Washington,District of Columbia,1275.38
+874,Marietta,Birt,Female,Dallas,Texas,148.74
+875,Evelyn,Williams,Female,Washington,District of Columbia,457.98
+876,Jacob,Althorpe,Female,Dallas,Texas,998.35
+877,Sophia,de Villier,Male,Dallas,Texas,168.15
+878,Aditya,Heckle,Male,Houston,Texas,1410.68
+879,Emma,Anderson,Female,Denver,Colorado,305.54
+880,Mia,Pankettman,Female,Washington,District of Columbia,429.31
+881,Mikaela,Johnson,Male,El Paso,Texas,397.2
+882,Diya,Poulden,Female,Washington,District of Columbia,480.7
+883,Mason,Heball,Male,Pittsburgh,Pennsylvania,2004.52
+884,Tine,Jackson,Female,New York City,New York,1416.71
+885,Sai,Hernandez,Male,Pittsburgh,Pennsylvania,851.2
+886,Vivaan,Heball,Male,Dallas,Texas,1145.47
+887,Bambi,Lopez,Male,Washington,District of Columbia,1365.65
+888,Sari,Williams,Male,Indianapolis,Indiana,1267.83
+889,Romain,Westrip,Female,Washington,District of Columbia,1192.8
+890,Bob,Jones,Male,Washington,District of Columbia,1323.72
+891,Mikaela,Heball,Male,El Paso,Texas,986.81
+892,Aarav,de Villier,Female,Savannah,Georgia,498.46
+893,Sophia,Alman,Female,Cincinnati,Ohio,94.12
+894,Elmore,Wilson,Male,Cincinnati,Ohio,554.75
+895,Aditya,Althorpe,Male,Savannah,Georgia,385.2
+896,Isabella,Jackson,Male,Washington,District of Columbia,1148.1
+897,Jacob,Rodriguez,Female,Waterbury,Connecticut,355.16
+898,Bambi,Alman,Male,El Paso,Texas,1590.68
+899,Roarke,Anderson,Male,Cincinnati,Ohio,232.5
+900,Isabella,Smith,Male,Houston,Texas,1379.87
+901,Romain,Davis,Female,Atlanta,Georgia,1264.63
+902,Bambi,Davis,Male,Indianapolis,Indiana,464.76
+903,Natale,Wilson,Female,El Paso,Texas,598.12
+904,Kavya,de Villier,Male,Savannah,Georgia,721.44
+905,Mason,MacWhan,Female,Atlanta,Georgia,616.45
+906,Aarav,de Villier,Male,San Diego,California,117.12
+907,Elijah,Martina,Male,Waterbury,Connecticut,1001.16
+908,Enrichetta,Cullip,Male,Washington,District of Columbia,515.93
+909,Noah,Molyneaux,Female,Reading,Pennsylvania,553.75
+910,Mikaela,Birt,Female,Pittsburgh,Pennsylvania,470.2
+911,Vihaan,Westrip,Male,San Antonio,Texas,1264.69
+912,Sari,Alman,Male,El Paso,Texas,133.97
+913,Noah,Southcott,Female,Denver,Colorado,909.6
+914,Elmore,Thomas,Female,San Diego,California,699.95
+915,Ava,MacWhan,Male,Sacramento,California,603.57
+916,Mason,Miller,Male,El Paso,Texas,1373.98
+917,Emma,Martina,Female,Dallas,Texas,841.71
+918,Arjun,Garcia,Female,Kansas City,Missouri,940.1
+919,Alice,Jones,Female,Washington,District of Columbia,855.18
+920,Mia,Davis,Female,San Antonio,Texas,1043.37
+921,Isha,Williams,Male,Savannah,Georgia,719.09
+922,Olivia,Davis,Male,Washington,District of Columbia,535.45
+923,Mason,Moore,Male,El Paso,Texas,535.9
+924,Tine,Brown,Male,San Diego,California,2079.68
+925,Alice,Johnson,Male,Washington,District of Columbia,2031.78
+926,Tobit,Althorpe,Male,Pittsburgh,Pennsylvania,1437.99
+927,Emma,Smith,Male,San Diego,California,566.46
+928,David,Althorpe,Female,Pittsburgh,Pennsylvania,565.92
+929,Elijah,Heball,Male,Atlanta,Georgia,423.54
+930,Olivia,Standbrooke,Male,San Antonio,Texas,218.3
+931,Sophia,Pankettman,Female,Pittsburgh,Pennsylvania,418.57
+932,Evelyn,Garcia,Female,El Paso,Texas,683.67
+933,Alice,Jackson,Female,Pittsburgh,Pennsylvania,1710.95
+934,Amelia,Standbrooke,Female,New Orleans,Louisiana,240.31
+935,Mason,Cullip,Female,San Diego,California,582.5
+936,Tobit,Cullip,Male,Sacramento,California,288.51
+937,Tine,Johnson,Male,New York City,New York,294.76
+938,Tine,Davis,Female,Washington,District of Columbia,538.7
+939,Logan,Standbrooke,Male,Dallas,Texas,811.02
+940,Jacob,McSperrin,Male,Washington,District of Columbia,1183.92
+941,Evelyn,Cullip,Male,Savannah,Georgia,337.48
+942,Elijah,Poulden,Male,Dallas,Texas,1010.63
+943,Merrili,Alman,Male,Carol Stream,Illinois,521.7
+944,Logan,Molyneaux,Male,El Paso,Texas,1717.26
+945,Marietta,Johnson,Female,New York City,New York,134.65
+946,Magdalena,Althorpe,Female,Houston,Texas,1383.69
+947,Issiah,Cullip,Male,New York City,New York,914.22
+948,Marietta,Birt,Female,Baltimore,Maryland,284.68
+949,Tobit,Southcott,Male,Waterbury,Connecticut,2650.8
+950,Bob,MacWhan,Female,New Orleans,Louisiana,777.06
+951,Mikaela,Heckle,Female,El Paso,Texas,176.94
+952,David,Martinez,Male,Baltimore,Maryland,1867.26
+953,Isabella,Westrip,Female,El Paso,Texas,230.95
+954,Lucas,Jones,Female,Reading,Pennsylvania,629.59
+955,Arjun,Standbrooke,Female,Denver,Colorado,1030.92
+956,Isabella,Williams,Female,Atlanta,Georgia,233.72
+957,Elijah,Davis,Female,El Paso,Texas,1289.77
+958,Mia,Davis,Male,Washington,District of Columbia,261.74
+959,Issiah,Lopez,Female,Dallas,Texas,763.19
+960,Elijah,Heball,Female,Reading,Pennsylvania,260.93
+961,Tine,Jackson,Female,Baltimore,Maryland,1269.56
+962,Elijah,Malpas,Male,Waterbury,Connecticut,1243.56
+963,Diya,Cullip,Female,Washington,District of Columbia,1435.6
+964,Natale,Moore,Male,Pittsburgh,Pennsylvania,860.76
+965,Tobit,Moore,Female,Dallas,Texas,1026.61
+966,Ava,Anderson,Male,Denver,Colorado,399.76
+967,Isabella,Johnson,Female,New York City,New York,1094.48
+968,David,Jones,Female,New York City,New York,1166.52
+969,Winonah,Jackson,Male,Pittsburgh,Pennsylvania,1098.23
+970,Cosimo,Cullip,Male,El Paso,Texas,340.96
+971,Charlie,Moore,Male,Sacramento,California,1734.23
+972,Elijah,Birt,Female,San Diego,California,1026.18
+973,Logan,Gonzalez,Female,El Paso,Texas,601.71
+974,Logan,Smith,Male,Indianapolis,Indiana,1888.5
+975,Tine,Rodriguez,Male,Denver,Colorado,2980.05
+976,Mikol,Molyneaux,Male,Carol Stream,Illinois,181.57
+977,Mikaela,Birt,Male,San Diego,California,659.47
+978,Olivia,Smith,Female,San Antonio,Texas,130.46
+979,Liam,Westrip,Female,San Antonio,Texas,1091.85
+980,Olivia,Taylor,Male,New Orleans,Louisiana,77.04
+981,Ava,Lopez,Female,Cincinnati,Ohio,1217.77
+982,Aarav,Hernandez,Male,New York City,New York,761.91
+983,Emma,Molyneaux,Female,Washington,District of Columbia,1490.56
+984,Amelia,Thomas,Male,Cincinnati,Ohio,130.5
+985,Ava,Hernandez,Female,Washington,District of Columbia,547.67
+986,Amelia,Taylor,Female,Dallas,Texas,138.7
+987,Isabella,Moore,Male,Washington,District of Columbia,387.15
+988,David,McSperrin,Female,Pittsburgh,Pennsylvania,1718.0
+989,Alice,McSperrin,Female,El Paso,Texas,303.23
+990,Arjun,Birt,Male,Cincinnati,Ohio,188.82
+991,Liam,Davis,Male,Baltimore,Maryland,206.1
+992,Emma,Brown,Female,Carol Stream,Illinois,809.67
+993,Sari,Martina,Male,New York City,New York,437.22
+994,Lucas,Lopez,Male,Pittsburgh,Pennsylvania,277.32
+995,Sophia,Thomas,Male,Pittsburgh,Pennsylvania,1344.71
+996,Merrili,Alman,Female,Reading,Pennsylvania,131.28
+997,Winonah,Heckle,Female,Indianapolis,Indiana,194.67
+998,Tobit,Birt,Male,Waterbury,Connecticut,674.67
+999,Issiah,Standbrooke,Male,Savannah,Georgia,1019.03
+1000,Elmore,Malpas,Male,Atlanta,Georgia,596.33
