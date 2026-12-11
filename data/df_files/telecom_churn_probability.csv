@@ -1,0 +1,1001 @@
+CustomerID,MonthlyCharges,TenureMonths,ContractType,Churn
+1,90.05,49,Month-to-Month,No
+2,53.26,5,Month-to-Month,No
+3,33.52,66,Two Year,No
+4,94.71,40,Month-to-Month,No
+5,24.43,26,One Year,No
+6,57.87,28,One Year,No
+7,55.34,62,Two Year,Yes
+8,23.14,34,One Year,No
+9,48.31,18,One Year,No
+10,39.0,31,Month-to-Month,No
+11,104.75,5,Month-to-Month,No
+12,45.88,12,One Year,No
+13,51.2,23,One Year,No
+14,50.0,16,Month-to-Month,Yes
+15,82.26,26,Month-to-Month,No
+16,45.85,5,Month-to-Month,Yes
+17,23.92,44,Month-to-Month,No
+18,55.22,9,Month-to-Month,No
+19,57.52,16,Month-to-Month,Yes
+20,52.36,71,Month-to-Month,No
+21,62.63,1,One Year,No
+22,50.26,21,One Year,Yes
+23,56.05,37,One Year,Yes
+24,49.71,23,One Year,No
+25,64.2,24,Month-to-Month,Yes
+26,104.07,10,Month-to-Month,No
+27,41.59,31,One Year,Yes
+28,54.59,55,Two Year,No
+29,40.84,43,One Year,No
+30,57.24,67,One Year,No
+31,52.7,51,One Year,No
+32,116.69,57,One Year,No
+33,47.78,32,One Year,No
+34,54.58,45,One Year,No
+35,98.94,42,Month-to-Month,No
+36,34.17,59,Month-to-Month,Yes
+37,95.36,37,Month-to-Month,Yes
+38,32.86,30,Month-to-Month,No
+39,68.36,6,One Year,No
+40,20.42,62,Month-to-Month,No
+41,106.12,32,Month-to-Month,No
+42,45.24,58,One Year,No
+43,55.19,49,Month-to-Month,No
+44,33.0,1,Two Year,No
+45,29.49,47,Month-to-Month,No
+46,55.39,36,Month-to-Month,No
+47,75.06,18,Month-to-Month,No
+48,48.69,20,Month-to-Month,Yes
+49,87.46,46,Month-to-Month,No
+50,62.31,7,Month-to-Month,No
+51,45.45,44,Month-to-Month,No
+52,45.63,61,Month-to-Month,No
+53,79.55,7,One Year,No
+54,53.41,1,Month-to-Month,No
+55,49.38,5,Month-to-Month,No
+56,100.9,53,Month-to-Month,No
+57,27.85,62,Two Year,No
+58,46.52,72,One Year,No
+59,36.81,3,Two Year,No
+60,74.53,35,Two Year,No
+61,112.85,4,Month-to-Month,No
+62,27.64,27,One Year,Yes
+63,82.23,23,Month-to-Month,No
+64,23.02,44,Two Year,No
+65,91.64,66,Month-to-Month,Yes
+66,90.57,58,Month-to-Month,No
+67,37.03,5,Two Year,No
+68,39.71,18,Two Year,No
+69,58.6,20,Two Year,Yes
+70,27.82,19,Month-to-Month,No
+71,97.19,26,Month-to-Month,No
+72,33.56,44,Month-to-Month,No
+73,22.88,54,Month-to-Month,No
+74,48.89,68,Month-to-Month,No
+75,90.96,51,Month-to-Month,No
+76,72.04,22,One Year,No
+77,21.3,14,Month-to-Month,Yes
+78,73.65,28,One Year,Yes
+79,45.35,58,Two Year,No
+80,58.56,72,One Year,No
+81,51.18,29,Month-to-Month,No
+82,88.29,13,Month-to-Month,No
+83,72.6,1,Month-to-Month,No
+84,67.51,6,One Year,No
+85,65.65,46,Month-to-Month,No
+86,31.68,43,Month-to-Month,No
+87,37.8,47,Two Year,No
+88,71.48,2,One Year,No
+89,25.74,32,Two Year,No
+90,69.27,13,Month-to-Month,No
+91,22.53,25,Two Year,No
+92,39.26,45,Month-to-Month,No
+93,57.79,20,Month-to-Month,No
+94,40.88,48,Two Year,No
+95,63.68,21,Two Year,No
+96,50.0,37,Month-to-Month,No
+97,48.12,34,Month-to-Month,No
+98,69.52,28,Month-to-Month,No
+99,47.08,10,One Year,No
+100,26.45,42,Two Year,No
+101,56.08,72,Month-to-Month,No
+102,42.73,47,Month-to-Month,No
+103,111.83,54,One Year,No
+104,96.39,58,One Year,No
+105,65.4,3,Month-to-Month,No
+106,43.22,58,One Year,Yes
+107,69.43,18,Two Year,No
+108,28.88,48,Month-to-Month,No
+109,28.77,71,One Year,No
+110,57.58,65,One Year,Yes
+111,31.52,30,Month-to-Month,No
+112,61.14,61,Two Year,No
+113,20.61,45,One Year,No
+114,59.54,10,Month-to-Month,Yes
+115,46.37,18,Month-to-Month,No
+116,49.63,69,One Year,No
+117,117.55,66,Month-to-Month,Yes
+118,37.91,65,Month-to-Month,No
+119,40.11,28,Month-to-Month,No
+120,40.56,24,One Year,No
+121,36.38,59,Two Year,No
+122,42.88,2,One Year,No
+123,117.1,65,Two Year,No
+124,42.54,44,Month-to-Month,No
+125,25.27,46,Month-to-Month,No
+126,53.8,32,Two Year,No
+127,97.54,71,Month-to-Month,No
+128,99.77,54,Two Year,No
+129,95.61,4,Month-to-Month,No
+130,66.77,38,Month-to-Month,No
+131,27.98,62,One Year,No
+132,113.84,6,Month-to-Month,No
+133,112.22,54,Month-to-Month,No
+134,57.84,18,Month-to-Month,No
+135,73.65,37,Month-to-Month,Yes
+136,59.76,64,Month-to-Month,No
+137,65.74,36,Two Year,No
+138,117.72,3,Month-to-Month,No
+139,49.5,2,Two Year,No
+140,100.82,54,One Year,Yes
+141,50.3,68,Month-to-Month,No
+142,39.17,22,Month-to-Month,No
+143,46.02,68,Two Year,Yes
+144,35.1,33,One Year,No
+145,103.96,5,Two Year,No
+146,89.16,39,Month-to-Month,No
+147,26.78,71,One Year,No
+148,62.68,19,One Year,No
+149,43.81,70,Two Year,Yes
+150,30.42,47,Month-to-Month,No
+151,81.24,29,Two Year,No
+152,73.32,50,Month-to-Month,Yes
+153,80.95,29,Two Year,No
+154,70.76,7,Month-to-Month,No
+155,79.61,63,One Year,No
+156,25.44,27,Month-to-Month,No
+157,38.2,41,Two Year,No
+158,57.39,54,Month-to-Month,No
+159,96.76,6,Month-to-Month,No
+160,41.8,52,One Year,Yes
+161,68.76,27,One Year,No
+162,26.11,40,Month-to-Month,No
+163,61.52,33,One Year,No
+164,33.34,56,Month-to-Month,No
+165,63.51,14,One Year,No
+166,32.32,8,One Year,No
+167,23.18,30,One Year,No
+168,24.79,9,Two Year,No
+169,77.93,18,Month-to-Month,Yes
+170,41.87,48,Month-to-Month,No
+171,44.66,59,One Year,No
+172,64.3,50,Month-to-Month,Yes
+173,57.28,23,Month-to-Month,No
+174,77.13,59,One Year,Yes
+175,51.65,30,Month-to-Month,No
+176,36.37,14,Month-to-Month,No
+177,63.11,55,Two Year,No
+178,93.62,38,Month-to-Month,Yes
+179,25.89,27,Month-to-Month,No
+180,47.37,48,Month-to-Month,Yes
+181,111.07,53,Month-to-Month,Yes
+182,97.13,17,One Year,No
+183,48.84,9,One Year,No
+184,101.88,38,One Year,No
+185,60.56,4,Month-to-Month,No
+186,37.71,46,Month-to-Month,No
+187,35.54,32,Month-to-Month,No
+188,43.43,16,One Year,No
+189,71.83,44,One Year,Yes
+190,55.69,28,Month-to-Month,No
+191,67.24,28,Two Year,Yes
+192,76.04,16,One Year,Yes
+193,26.16,49,Month-to-Month,No
+194,28.08,66,One Year,Yes
+195,94.47,45,One Year,No
+196,47.84,18,Month-to-Month,No
+197,47.86,61,Month-to-Month,Yes
+198,73.76,9,One Year,No
+199,65.4,21,Two Year,No
+200,20.17,3,One Year,No
+201,113.63,62,One Year,Yes
+202,54.12,4,One Year,No
+203,45.41,40,Month-to-Month,Yes
+204,110.08,14,Month-to-Month,No
+205,26.96,16,Month-to-Month,No
+206,108.55,44,Two Year,No
+207,112.62,58,Two Year,No
+208,84.02,2,Two Year,No
+209,62.35,12,Month-to-Month,No
+210,20.14,21,Month-to-Month,No
+211,92.03,68,One Year,No
+212,101.38,5,Month-to-Month,No
+213,56.73,13,Month-to-Month,No
+214,54.44,30,One Year,No
+215,89.13,24,One Year,No
+216,53.98,4,One Year,No
+217,35.81,39,Month-to-Month,No
+218,69.07,44,Month-to-Month,No
+219,20.12,13,Month-to-Month,No
+220,99.12,50,Month-to-Month,No
+221,97.6,5,Month-to-Month,No
+222,34.26,53,Month-to-Month,No
+223,35.83,19,Two Year,No
+224,114.13,17,Month-to-Month,No
+225,111.88,15,Month-to-Month,Yes
+226,37.6,63,Month-to-Month,No
+227,70.69,37,One Year,No
+228,82.97,50,Month-to-Month,No
+229,112.93,15,Month-to-Month,No
+230,69.46,5,Month-to-Month,Yes
+231,89.65,3,Month-to-Month,No
+232,39.01,32,One Year,No
+233,110.33,24,Month-to-Month,Yes
+234,63.11,56,Month-to-Month,No
+235,90.68,57,One Year,No
+236,55.05,23,Month-to-Month,No
+237,74.83,32,One Year,No
+238,37.97,28,Month-to-Month,No
+239,105.83,49,One Year,No
+240,76.41,46,Month-to-Month,Yes
+241,41.16,47,Month-to-Month,No
+242,53.41,4,Month-to-Month,No
+243,65.45,25,Two Year,No
+244,24.25,70,Month-to-Month,No
+245,40.64,25,Two Year,Yes
+246,20.84,13,Two Year,No
+247,28.04,15,Month-to-Month,No
+248,44.39,2,Month-to-Month,Yes
+249,75.76,57,Month-to-Month,No
+250,106.73,1,Two Year,No
+251,52.13,43,One Year,No
+252,32.45,29,Month-to-Month,No
+253,92.41,7,Month-to-Month,No
+254,55.64,64,Two Year,Yes
+255,79.92,54,Month-to-Month,No
+256,78.43,60,Month-to-Month,No
+257,34.74,68,Month-to-Month,No
+258,56.87,66,Month-to-Month,No
+259,31.23,51,Two Year,No
+260,68.86,39,One Year,No
+261,109.61,51,Month-to-Month,Yes
+262,37.35,33,Month-to-Month,No
+263,116.34,14,One Year,No
+264,105.33,28,Month-to-Month,No
+265,69.17,34,Month-to-Month,No
+266,50.86,4,Month-to-Month,Yes
+267,112.14,62,One Year,No
+268,47.92,66,Two Year,No
+269,27.89,31,One Year,No
+270,43.19,36,Month-to-Month,No
+271,63.95,61,One Year,No
+272,117.57,33,Month-to-Month,Yes
+273,42.77,50,Two Year,No
+274,46.26,38,Month-to-Month,No
+275,43.74,20,Month-to-Month,No
+276,26.26,58,Month-to-Month,No
+277,52.19,14,Month-to-Month,No
+278,52.86,17,Month-to-Month,No
+279,47.73,50,One Year,No
+280,39.22,52,One Year,No
+281,56.51,69,Two Year,Yes
+282,22.17,52,Month-to-Month,No
+283,70.52,2,Month-to-Month,No
+284,48.0,62,Month-to-Month,Yes
+285,84.16,30,Month-to-Month,No
+286,115.03,1,Month-to-Month,No
+287,90.71,42,Two Year,No
+288,67.9,13,Two Year,No
+289,21.67,30,Month-to-Month,No
+290,64.43,34,One Year,No
+291,79.34,6,One Year,No
+292,22.33,62,Month-to-Month,No
+293,89.57,37,One Year,No
+294,54.08,70,Month-to-Month,No
+295,76.96,34,Month-to-Month,No
+296,25.42,43,Two Year,Yes
+297,68.35,59,One Year,No
+298,58.62,16,Month-to-Month,No
+299,34.2,66,Month-to-Month,No
+300,72.27,14,Two Year,Yes
+301,60.6,72,Month-to-Month,No
+302,44.7,47,Two Year,No
+303,49.26,38,Two Year,No
+304,34.77,16,Month-to-Month,No
+305,27.62,41,One Year,No
+306,51.53,40,One Year,No
+307,52.97,71,One Year,No
+308,57.85,61,Month-to-Month,No
+309,43.29,35,Month-to-Month,No
+310,25.61,29,Month-to-Month,No
+311,53.17,28,One Year,Yes
+312,47.45,28,One Year,Yes
+313,21.12,1,One Year,No
+314,36.87,3,One Year,Yes
+315,48.71,55,Month-to-Month,No
+316,55.25,19,Month-to-Month,No
+317,39.09,30,One Year,Yes
+318,46.57,51,Month-to-Month,No
+319,110.39,44,One Year,No
+320,33.73,26,Month-to-Month,No
+321,54.52,55,Month-to-Month,No
+322,40.96,12,Two Year,No
+323,113.62,35,Month-to-Month,No
+324,84.22,8,Month-to-Month,No
+325,47.61,39,One Year,No
+326,31.03,7,One Year,No
+327,27.98,68,Two Year,No
+328,21.32,48,Two Year,No
+329,28.64,18,One Year,No
+330,77.43,45,Month-to-Month,No
+331,92.16,26,Month-to-Month,No
+332,57.03,38,Two Year,No
+333,55.62,13,Month-to-Month,No
+334,21.77,37,Two Year,No
+335,64.5,8,One Year,No
+336,69.87,12,Month-to-Month,Yes
+337,36.21,43,Month-to-Month,Yes
+338,39.43,37,One Year,No
+339,33.32,22,Month-to-Month,No
+340,74.62,5,Month-to-Month,No
+341,38.48,31,One Year,No
+342,59.86,67,Month-to-Month,No
+343,101.42,51,Month-to-Month,No
+344,86.92,5,One Year,No
+345,21.8,68,One Year,No
+346,21.18,31,Month-to-Month,No
+347,28.01,42,Two Year,Yes
+348,46.34,1,Two Year,Yes
+349,68.59,23,Month-to-Month,Yes
+350,77.49,57,Month-to-Month,No
+351,69.36,24,One Year,No
+352,54.45,12,Month-to-Month,No
+353,44.93,7,Two Year,Yes
+354,42.39,67,One Year,No
+355,48.12,59,Month-to-Month,No
+356,38.04,4,One Year,No
+357,57.53,67,Month-to-Month,No
+358,48.64,60,Two Year,Yes
+359,25.71,26,Month-to-Month,No
+360,54.72,48,Two Year,No
+361,73.59,19,Month-to-Month,No
+362,94.17,18,One Year,No
+363,43.55,52,Two Year,No
+364,45.2,15,Month-to-Month,No
+365,33.65,26,Month-to-Month,No
+366,80.48,26,Two Year,No
+367,31.46,11,Two Year,No
+368,29.71,60,Month-to-Month,No
+369,36.32,49,Month-to-Month,No
+370,26.18,63,Two Year,No
+371,93.85,38,Month-to-Month,No
+372,76.76,13,One Year,No
+373,59.44,21,Month-to-Month,No
+374,97.04,26,Month-to-Month,Yes
+375,88.94,68,Two Year,No
+376,86.0,18,Month-to-Month,Yes
+377,29.2,50,Two Year,No
+378,43.56,9,One Year,No
+379,79.2,69,Month-to-Month,No
+380,33.94,47,Month-to-Month,No
+381,50.08,32,Month-to-Month,No
+382,99.33,25,Two Year,No
+383,112.53,26,One Year,No
+384,66.06,17,One Year,No
+385,26.09,44,Month-to-Month,No
+386,105.08,63,Month-to-Month,No
+387,56.14,18,Month-to-Month,No
+388,87.22,54,One Year,No
+389,83.94,41,Month-to-Month,No
+390,28.38,56,Month-to-Month,Yes
+391,115.72,56,Month-to-Month,No
+392,89.0,3,Month-to-Month,Yes
+393,56.92,2,One Year,Yes
+394,41.85,66,One Year,No
+395,49.67,12,Two Year,No
+396,27.71,42,Month-to-Month,No
+397,104.69,55,One Year,Yes
+398,30.96,37,Month-to-Month,No
+399,96.03,1,Two Year,Yes
+400,45.77,1,One Year,Yes
+401,62.5,49,Month-to-Month,No
+402,81.97,65,Two Year,Yes
+403,90.73,25,Month-to-Month,No
+404,30.85,40,Month-to-Month,No
+405,52.03,68,Month-to-Month,No
+406,97.6,60,Month-to-Month,No
+407,36.0,39,Two Year,No
+408,23.98,48,One Year,No
+409,44.65,70,One Year,No
+410,37.09,58,Two Year,No
+411,33.68,30,One Year,No
+412,56.28,50,Month-to-Month,No
+413,20.9,24,Month-to-Month,No
+414,84.27,67,Month-to-Month,No
+415,90.49,7,Two Year,No
+416,26.85,17,Two Year,No
+417,26.44,25,One Year,No
+418,88.87,15,Month-to-Month,No
+419,72.18,43,Month-to-Month,No
+420,53.83,52,Two Year,No
+421,106.12,65,Month-to-Month,No
+422,115.95,37,One Year,Yes
+423,21.35,45,Month-to-Month,No
+424,62.62,44,Month-to-Month,No
+425,62.23,1,One Year,No
+426,48.37,52,Two Year,No
+427,26.13,2,One Year,No
+428,59.22,40,Month-to-Month,No
+429,56.92,72,Month-to-Month,No
+430,110.34,57,Two Year,No
+431,64.17,37,One Year,No
+432,108.71,23,Month-to-Month,No
+433,49.96,61,One Year,No
+434,31.3,62,Month-to-Month,No
+435,52.08,27,Month-to-Month,No
+436,27.86,8,Two Year,No
+437,23.59,42,One Year,No
+438,75.89,46,Month-to-Month,No
+439,97.38,68,Month-to-Month,No
+440,79.89,65,Two Year,No
+441,90.91,17,One Year,No
+442,40.04,19,One Year,Yes
+443,64.09,72,Month-to-Month,No
+444,30.73,24,Two Year,No
+445,91.62,34,Two Year,Yes
+446,67.76,22,Month-to-Month,No
+447,67.84,29,Month-to-Month,No
+448,107.51,41,One Year,No
+449,57.07,22,Two Year,No
+450,29.59,30,One Year,No
+451,87.97,26,Two Year,No
+452,48.31,8,One Year,Yes
+453,30.06,57,Month-to-Month,No
+454,63.34,65,Month-to-Month,No
+455,36.56,36,Two Year,No
+456,58.56,15,Month-to-Month,No
+457,37.37,47,Month-to-Month,Yes
+458,42.13,39,One Year,No
+459,65.41,40,Month-to-Month,No
+460,102.67,43,Two Year,No
+461,67.04,52,Month-to-Month,No
+462,62.98,3,Month-to-Month,No
+463,44.94,8,Month-to-Month,No
+464,52.5,7,One Year,No
+465,25.28,12,One Year,Yes
+466,59.58,70,Month-to-Month,No
+467,26.15,53,Month-to-Month,No
+468,52.85,48,Month-to-Month,No
+469,33.97,51,One Year,No
+470,55.57,3,Two Year,No
+471,27.76,16,One Year,No
+472,35.54,58,Month-to-Month,No
+473,91.94,34,One Year,No
+474,58.55,37,Month-to-Month,No
+475,47.74,55,Month-to-Month,Yes
+476,72.32,6,Month-to-Month,No
+477,42.44,58,Month-to-Month,No
+478,28.95,50,Month-to-Month,No
+479,38.91,30,One Year,No
+480,32.2,36,Month-to-Month,Yes
+481,60.95,6,One Year,No
+482,74.04,15,Two Year,Yes
+483,67.12,18,One Year,No
+484,28.56,64,Month-to-Month,No
+485,44.95,9,One Year,No
+486,101.11,21,Month-to-Month,No
+487,99.52,10,Month-to-Month,No
+488,43.9,21,Month-to-Month,No
+489,55.68,1,Two Year,Yes
+490,38.07,20,Two Year,No
+491,20.26,53,Two Year,No
+492,63.97,56,One Year,No
+493,54.48,28,Month-to-Month,No
+494,107.68,51,Two Year,No
+495,51.28,45,Two Year,No
+496,103.54,66,Month-to-Month,No
+497,28.65,58,Two Year,No
+498,91.1,17,Two Year,No
+499,73.16,43,Month-to-Month,No
+500,50.48,57,Month-to-Month,No
+501,46.53,23,Month-to-Month,No
+502,32.47,42,One Year,No
+503,50.94,29,Month-to-Month,No
+504,31.26,23,Month-to-Month,No
+505,67.28,15,One Year,No
+506,25.71,3,Two Year,No
+507,46.18,54,Two Year,No
+508,59.32,59,One Year,No
+509,42.82,47,Month-to-Month,No
+510,49.9,18,Month-to-Month,No
+511,41.87,2,One Year,No
+512,70.98,46,Month-to-Month,No
+513,24.66,15,One Year,No
+514,99.77,40,Two Year,No
+515,86.7,70,One Year,No
+516,107.06,1,One Year,No
+517,41.61,42,One Year,No
+518,47.34,72,Two Year,No
+519,43.73,25,Month-to-Month,No
+520,38.81,59,Month-to-Month,Yes
+521,49.87,60,Month-to-Month,Yes
+522,103.24,36,One Year,No
+523,64.53,23,Month-to-Month,No
+524,85.3,49,Month-to-Month,No
+525,90.9,45,One Year,No
+526,51.53,35,Month-to-Month,No
+527,72.27,14,One Year,No
+528,39.53,54,Month-to-Month,No
+529,65.2,16,Month-to-Month,No
+530,52.61,10,Month-to-Month,No
+531,81.2,5,Month-to-Month,No
+532,86.73,33,Two Year,No
+533,76.81,9,Two Year,Yes
+534,105.04,25,One Year,No
+535,29.59,18,One Year,No
+536,41.71,34,One Year,No
+537,25.42,56,Two Year,No
+538,103.9,33,Month-to-Month,No
+539,63.09,41,Month-to-Month,No
+540,34.19,11,One Year,No
+541,31.65,9,Two Year,No
+542,36.81,71,Month-to-Month,Yes
+543,110.31,45,Month-to-Month,Yes
+544,60.83,2,Month-to-Month,No
+545,44.6,41,Month-to-Month,No
+546,55.65,1,One Year,No
+547,43.39,6,Month-to-Month,No
+548,86.39,27,Two Year,Yes
+549,37.47,48,One Year,No
+550,59.06,45,Month-to-Month,Yes
+551,22.22,57,Two Year,No
+552,41.62,13,One Year,No
+553,42.58,14,Month-to-Month,No
+554,45.59,39,Month-to-Month,No
+555,75.11,63,Two Year,Yes
+556,61.83,53,Month-to-Month,No
+557,66.22,49,Month-to-Month,No
+558,21.03,7,Month-to-Month,No
+559,72.89,64,Month-to-Month,Yes
+560,21.28,71,One Year,No
+561,44.69,42,Month-to-Month,No
+562,67.78,25,One Year,No
+563,48.91,48,Month-to-Month,No
+564,32.92,47,Two Year,No
+565,106.6,67,Month-to-Month,No
+566,91.98,8,Two Year,No
+567,32.05,38,Two Year,No
+568,92.36,52,Month-to-Month,No
+569,100.09,26,One Year,Yes
+570,22.19,61,Month-to-Month,No
+571,44.65,5,Two Year,No
+572,68.18,8,One Year,No
+573,76.22,57,Month-to-Month,No
+574,56.67,10,Month-to-Month,No
+575,51.09,31,Month-to-Month,No
+576,73.4,21,Two Year,No
+577,30.2,50,One Year,No
+578,65.52,1,Month-to-Month,Yes
+579,40.32,26,Month-to-Month,No
+580,33.64,71,Month-to-Month,No
+581,97.7,27,One Year,No
+582,67.58,44,Month-to-Month,No
+583,40.0,72,Month-to-Month,Yes
+584,116.42,44,Two Year,No
+585,27.41,55,Month-to-Month,Yes
+586,68.35,70,One Year,No
+587,27.53,45,Month-to-Month,No
+588,116.51,60,Month-to-Month,No
+589,64.16,37,One Year,No
+590,79.49,59,Month-to-Month,No
+591,61.82,47,Month-to-Month,No
+592,110.32,25,Two Year,Yes
+593,54.77,41,Two Year,Yes
+594,60.91,25,One Year,No
+595,27.21,29,Month-to-Month,No
+596,49.09,22,Month-to-Month,No
+597,30.28,36,Month-to-Month,Yes
+598,36.38,25,Two Year,No
+599,71.11,46,Two Year,No
+600,25.57,27,Month-to-Month,No
+601,52.54,36,Two Year,Yes
+602,63.56,11,Month-to-Month,No
+603,92.03,28,One Year,No
+604,34.38,26,Month-to-Month,Yes
+605,55.12,70,Month-to-Month,No
+606,42.04,33,Two Year,No
+607,67.47,2,Two Year,Yes
+608,77.88,23,Month-to-Month,No
+609,63.37,53,Month-to-Month,No
+610,46.2,12,One Year,No
+611,67.01,12,Month-to-Month,No
+612,26.41,27,One Year,Yes
+613,68.34,26,One Year,No
+614,38.94,35,Month-to-Month,No
+615,104.67,3,Month-to-Month,No
+616,65.74,52,Month-to-Month,No
+617,103.68,16,Two Year,No
+618,65.87,52,Month-to-Month,No
+619,88.64,41,One Year,No
+620,87.49,15,Month-to-Month,Yes
+621,37.43,34,One Year,No
+622,45.23,3,Month-to-Month,No
+623,20.74,51,Month-to-Month,No
+624,54.9,22,One Year,No
+625,53.13,28,One Year,No
+626,38.91,12,Month-to-Month,No
+627,41.35,27,Month-to-Month,Yes
+628,56.53,29,Two Year,No
+629,114.38,17,Month-to-Month,No
+630,27.72,71,Month-to-Month,Yes
+631,39.76,21,Month-to-Month,No
+632,60.34,14,Month-to-Month,No
+633,108.31,40,One Year,No
+634,75.05,23,One Year,No
+635,39.66,33,Month-to-Month,Yes
+636,65.19,53,One Year,Yes
+637,57.19,6,Month-to-Month,No
+638,117.51,37,One Year,Yes
+639,63.23,2,Month-to-Month,Yes
+640,57.26,4,Month-to-Month,No
+641,24.0,7,One Year,No
+642,59.32,12,Month-to-Month,No
+643,83.01,26,Month-to-Month,No
+644,114.61,68,Month-to-Month,No
+645,24.73,66,One Year,No
+646,37.11,8,Month-to-Month,No
+647,37.42,72,One Year,No
+648,79.79,46,One Year,Yes
+649,33.19,40,One Year,Yes
+650,83.14,58,Month-to-Month,No
+651,54.37,35,Two Year,No
+652,59.72,20,Month-to-Month,No
+653,51.35,39,Two Year,No
+654,105.14,53,One Year,No
+655,101.49,50,Month-to-Month,Yes
+656,56.01,13,One Year,No
+657,43.43,68,Month-to-Month,Yes
+658,39.64,21,Month-to-Month,No
+659,41.24,60,Month-to-Month,No
+660,32.14,23,One Year,No
+661,113.85,5,One Year,Yes
+662,30.2,72,Two Year,No
+663,38.7,43,Month-to-Month,No
+664,71.81,16,One Year,No
+665,93.58,1,One Year,Yes
+666,32.68,10,One Year,No
+667,77.93,13,Month-to-Month,Yes
+668,82.15,67,Month-to-Month,Yes
+669,92.35,13,One Year,No
+670,22.72,12,Month-to-Month,No
+671,110.69,61,Month-to-Month,No
+672,36.66,64,Month-to-Month,No
+673,77.84,16,Month-to-Month,No
+674,110.17,47,Month-to-Month,Yes
+675,111.17,39,Month-to-Month,No
+676,88.01,42,One Year,No
+677,117.0,23,Two Year,Yes
+678,46.84,55,Month-to-Month,No
+679,32.73,64,Month-to-Month,Yes
+680,104.94,53,Two Year,No
+681,83.25,66,Month-to-Month,No
+682,64.83,8,Two Year,No
+683,61.91,48,One Year,No
+684,85.6,72,Month-to-Month,No
+685,64.53,39,Month-to-Month,No
+686,51.4,68,Month-to-Month,No
+687,55.16,26,One Year,No
+688,56.1,65,Month-to-Month,No
+689,58.25,68,Two Year,No
+690,63.18,45,One Year,No
+691,63.95,51,Two Year,No
+692,42.51,38,Two Year,No
+693,72.55,23,Month-to-Month,No
+694,36.59,39,Month-to-Month,No
+695,65.19,70,Two Year,No
+696,49.29,2,Month-to-Month,No
+697,20.5,15,Month-to-Month,Yes
+698,32.85,36,Month-to-Month,No
+699,24.99,25,Month-to-Month,No
+700,60.23,45,Two Year,No
+701,73.08,26,Month-to-Month,No
+702,70.77,48,One Year,Yes
+703,46.24,8,Two Year,No
+704,39.71,24,Month-to-Month,No
+705,58.79,50,One Year,No
+706,64.7,34,Month-to-Month,No
+707,49.82,52,Month-to-Month,No
+708,69.49,46,Month-to-Month,No
+709,76.98,24,Month-to-Month,Yes
+710,48.19,31,Month-to-Month,No
+711,29.48,70,Month-to-Month,No
+712,110.62,70,Month-to-Month,No
+713,60.34,3,Month-to-Month,No
+714,33.76,51,One Year,No
+715,45.04,36,Month-to-Month,Yes
+716,38.34,1,Two Year,No
+717,57.16,46,Two Year,No
+718,33.69,2,One Year,No
+719,111.22,23,One Year,No
+720,100.91,50,One Year,No
+721,107.23,59,One Year,No
+722,62.15,30,Two Year,No
+723,38.89,59,Two Year,No
+724,69.88,61,Month-to-Month,No
+725,72.24,33,One Year,No
+726,115.57,13,Two Year,No
+727,114.13,48,Month-to-Month,Yes
+728,35.91,1,Month-to-Month,Yes
+729,68.71,65,One Year,Yes
+730,41.18,28,One Year,No
+731,33.12,55,Month-to-Month,No
+732,53.83,53,Month-to-Month,No
+733,47.79,35,Month-to-Month,No
+734,45.99,70,One Year,Yes
+735,48.91,58,Two Year,No
+736,64.34,64,Two Year,No
+737,42.39,7,Month-to-Month,No
+738,39.56,35,Month-to-Month,No
+739,30.12,69,One Year,No
+740,73.29,59,One Year,No
+741,51.91,33,Month-to-Month,No
+742,47.72,6,Month-to-Month,No
+743,62.21,21,Month-to-Month,No
+744,40.35,42,One Year,No
+745,109.38,47,One Year,No
+746,54.53,67,Month-to-Month,No
+747,40.52,7,Two Year,No
+748,74.07,29,One Year,No
+749,36.06,20,Two Year,No
+750,37.43,70,Month-to-Month,No
+751,50.03,12,Month-to-Month,No
+752,100.24,16,Two Year,No
+753,31.99,22,Two Year,No
+754,99.57,8,Two Year,No
+755,32.7,47,Two Year,No
+756,22.58,38,Month-to-Month,No
+757,43.8,41,Month-to-Month,No
+758,30.26,66,Month-to-Month,No
+759,87.56,32,Two Year,Yes
+760,60.23,23,Month-to-Month,No
+761,82.14,28,One Year,No
+762,88.49,58,Two Year,Yes
+763,43.83,39,Two Year,Yes
+764,35.17,13,Two Year,No
+765,88.15,50,One Year,No
+766,56.07,54,Month-to-Month,No
+767,59.55,18,Two Year,No
+768,33.51,41,Month-to-Month,No
+769,77.56,41,Month-to-Month,No
+770,72.07,13,Two Year,No
+771,41.7,1,One Year,No
+772,59.24,52,Month-to-Month,No
+773,65.37,45,Month-to-Month,No
+774,23.02,52,Month-to-Month,No
+775,68.24,28,Two Year,No
+776,45.39,38,One Year,No
+777,33.3,71,Month-to-Month,No
+778,50.03,17,One Year,No
+779,67.64,48,Two Year,Yes
+780,63.21,10,Two Year,Yes
+781,20.87,5,Month-to-Month,Yes
+782,98.7,69,One Year,No
+783,109.02,10,Month-to-Month,No
+784,62.73,48,Month-to-Month,No
+785,20.69,38,Month-to-Month,No
+786,77.94,59,Month-to-Month,No
+787,38.51,40,One Year,No
+788,101.63,51,Month-to-Month,Yes
+789,24.91,65,Month-to-Month,No
+790,20.63,60,Month-to-Month,No
+791,22.03,52,Month-to-Month,No
+792,99.02,12,One Year,No
+793,91.23,13,Month-to-Month,No
+794,33.99,36,Month-to-Month,No
+795,55.03,48,Two Year,No
+796,37.61,49,Month-to-Month,No
+797,76.03,57,Two Year,No
+798,93.77,8,One Year,No
+799,76.87,13,One Year,No
+800,90.84,11,One Year,No
+801,102.26,39,Month-to-Month,No
+802,62.37,46,Two Year,Yes
+803,26.65,9,Two Year,No
+804,68.57,63,Month-to-Month,Yes
+805,35.68,22,One Year,Yes
+806,49.82,48,Month-to-Month,No
+807,60.83,55,Two Year,No
+808,89.3,3,Two Year,Yes
+809,60.09,63,Month-to-Month,No
+810,61.87,70,Two Year,No
+811,27.46,70,Two Year,No
+812,117.04,11,One Year,No
+813,69.68,29,Month-to-Month,No
+814,32.84,17,Two Year,No
+815,24.07,33,One Year,No
+816,56.02,71,Month-to-Month,No
+817,51.35,55,Two Year,Yes
+818,45.29,56,One Year,No
+819,57.8,31,Two Year,No
+820,97.34,68,One Year,No
+821,52.39,67,Month-to-Month,No
+822,43.55,59,Two Year,No
+823,51.06,59,One Year,No
+824,61.94,47,Month-to-Month,No
+825,54.93,7,Month-to-Month,No
+826,114.75,21,Month-to-Month,No
+827,56.67,56,One Year,Yes
+828,71.99,24,Month-to-Month,No
+829,78.76,13,Two Year,No
+830,90.24,69,Two Year,No
+831,30.36,36,One Year,No
+832,94.53,62,Month-to-Month,Yes
+833,67.05,21,One Year,No
+834,44.45,26,Month-to-Month,No
+835,51.83,25,Two Year,Yes
+836,93.4,27,Month-to-Month,No
+837,32.41,32,Two Year,No
+838,38.67,22,Month-to-Month,No
+839,50.37,59,Month-to-Month,No
+840,81.22,24,Two Year,Yes
+841,62.62,32,Month-to-Month,No
+842,86.29,62,Two Year,No
+843,36.32,32,Two Year,No
+844,58.08,1,Month-to-Month,No
+845,31.06,1,Month-to-Month,No
+846,114.19,32,One Year,Yes
+847,49.78,47,Two Year,Yes
+848,23.04,68,Two Year,No
+849,94.35,10,Month-to-Month,Yes
+850,45.04,40,One Year,No
+851,24.17,21,Month-to-Month,No
+852,95.84,33,One Year,No
+853,51.45,32,Two Year,No
+854,53.3,23,Two Year,No
+855,36.93,2,Month-to-Month,No
+856,108.52,6,Month-to-Month,No
+857,60.77,38,Month-to-Month,No
+858,31.11,17,Month-to-Month,No
+859,51.74,24,Month-to-Month,Yes
+860,28.43,7,Two Year,No
+861,111.5,4,Month-to-Month,No
+862,87.81,10,Month-to-Month,No
+863,22.79,28,One Year,Yes
+864,78.92,12,Month-to-Month,No
+865,63.81,17,Month-to-Month,No
+866,55.27,22,Two Year,No
+867,86.14,21,Month-to-Month,No
+868,51.24,1,Month-to-Month,No
+869,46.3,9,One Year,Yes
+870,59.47,69,Month-to-Month,Yes
+871,95.57,49,Month-to-Month,No
+872,55.04,9,Month-to-Month,No
+873,56.12,21,Month-to-Month,No
+874,37.39,28,Two Year,No
+875,108.11,66,Month-to-Month,No
+876,88.68,64,Month-to-Month,No
+877,68.6,56,Month-to-Month,No
+878,48.71,8,Two Year,Yes
+879,35.83,36,Month-to-Month,No
+880,60.95,35,Two Year,No
+881,25.95,46,Month-to-Month,No
+882,45.95,61,Two Year,Yes
+883,57.96,24,Month-to-Month,No
+884,50.24,41,Month-to-Month,No
+885,30.51,19,Month-to-Month,No
+886,33.02,16,Month-to-Month,Yes
+887,67.6,23,One Year,Yes
+888,55.89,53,One Year,No
+889,59.61,32,One Year,Yes
+890,49.93,50,Month-to-Month,No
+891,81.01,50,One Year,Yes
+892,49.03,27,Month-to-Month,No
+893,34.54,69,Two Year,No
+894,32.22,4,One Year,No
+895,100.23,65,One Year,No
+896,23.39,1,Two Year,No
+897,87.06,28,One Year,No
+898,42.43,60,One Year,No
+899,109.04,50,Month-to-Month,Yes
+900,62.2,24,One Year,No
+901,28.32,64,Month-to-Month,No
+902,25.48,10,Month-to-Month,No
+903,36.92,49,Two Year,No
+904,83.75,38,Month-to-Month,No
+905,56.07,15,One Year,No
+906,91.01,67,Month-to-Month,No
+907,75.05,56,Month-to-Month,No
+908,60.01,1,Two Year,No
+909,68.64,7,Month-to-Month,No
+910,77.07,5,One Year,No
+911,39.39,30,One Year,No
+912,68.26,31,Two Year,No
+913,50.79,53,Month-to-Month,No
+914,22.93,49,One Year,No
+915,41.33,2,Month-to-Month,No
+916,100.96,35,Month-to-Month,No
+917,30.48,57,Month-to-Month,No
+918,33.65,65,Month-to-Month,No
+919,107.94,22,Month-to-Month,No
+920,77.71,4,Month-to-Month,No
+921,42.61,12,Month-to-Month,No
+922,55.77,25,One Year,Yes
+923,50.77,32,Month-to-Month,No
+924,66.73,26,Month-to-Month,Yes
+925,100.67,7,Month-to-Month,No
+926,55.71,25,Month-to-Month,No
+927,45.42,21,One Year,No
+928,48.76,36,Two Year,No
+929,30.57,6,One Year,No
+930,32.31,57,One Year,No
+931,74.46,31,Month-to-Month,No
+932,29.82,23,Two Year,No
+933,63.79,66,Month-to-Month,No
+934,26.82,54,Month-to-Month,No
+935,58.57,10,Month-to-Month,No
+936,63.7,11,Month-to-Month,No
+937,30.06,1,One Year,No
+938,68.01,41,Month-to-Month,No
+939,21.73,26,Month-to-Month,No
+940,22.27,28,Month-to-Month,No
+941,93.56,37,Two Year,No
+942,37.69,39,One Year,No
+943,30.07,1,Two Year,Yes
+944,103.13,8,Two Year,No
+945,35.42,57,Two Year,No
+946,45.47,69,Month-to-Month,No
+947,76.05,61,Month-to-Month,Yes
+948,39.85,66,Month-to-Month,No
+949,44.49,34,Month-to-Month,No
+950,28.1,60,One Year,No
+951,24.9,64,Month-to-Month,Yes
+952,52.89,65,Month-to-Month,No
+953,57.48,11,One Year,No
+954,79.75,11,Month-to-Month,No
+955,76.15,29,Month-to-Month,No
+956,65.26,37,Month-to-Month,No
+957,82.91,69,One Year,No
+958,26.38,23,Month-to-Month,No
+959,52.96,60,Month-to-Month,No
+960,108.89,64,Month-to-Month,No
+961,92.14,70,One Year,Yes
+962,108.72,14,Month-to-Month,No
+963,101.68,18,Month-to-Month,No
+964,67.41,16,Two Year,No
+965,116.27,53,Two Year,No
+966,43.09,50,Month-to-Month,No
+967,64.21,30,Month-to-Month,No
+968,62.24,7,Month-to-Month,No
+969,80.22,38,One Year,No
+970,110.83,53,Month-to-Month,No
+971,41.66,35,Two Year,No
+972,112.81,20,Two Year,Yes
+973,57.41,43,One Year,No
+974,68.75,48,Month-to-Month,No
+975,55.69,43,Two Year,No
+976,41.14,63,One Year,No
+977,71.73,23,One Year,No
+978,87.53,44,Month-to-Month,Yes
+979,41.74,62,One Year,No
+980,76.75,16,Two Year,No
+981,55.4,21,Two Year,No
+982,95.9,4,One Year,Yes
+983,26.81,27,Month-to-Month,Yes
+984,76.64,4,Month-to-Month,No
+985,94.19,54,One Year,No
+986,117.84,7,Two Year,No
+987,80.76,50,One Year,No
+988,49.83,42,Month-to-Month,No
+989,41.17,72,Month-to-Month,Yes
+990,49.09,26,One Year,No
+991,63.78,25,Two Year,No
+992,62.39,18,Month-to-Month,Yes
+993,45.83,39,Month-to-Month,Yes
+994,48.66,16,Two Year,No
+995,32.81,9,Month-to-Month,No
+996,46.66,69,Month-to-Month,Yes
+997,20.75,49,Month-to-Month,No
+998,49.77,9,Month-to-Month,No
+999,79.19,45,Month-to-Month,No
+1000,42.05,22,One Year,No
